@@ -1,0 +1,42 @@
+﻿item,item_en,item_id,2026-Q2,2026-Q1,2025-Q4,2025-Q3,2025-Q2,2025-Q1,2024-Q4,2024-Q3
+Lợi nhuận/(lỗ) trước thuế,Net profit/(loss) before tax,net_profit_loss_before_tax,98145024957.0,90096530737.0,72887489567.0,34450393863.0,86523138470.0,54672543272.0,79427117817.0,49769324122.0
+Khấu hao TSCĐ và BĐSĐT,Depreciation and amortization,depreciation_and_amortization,17710484993.0,17744230916.0,17276047893.0,17334566654.0,17224198704.0,16928088839.0,16856393363.0,16667334845.0
+Chi phí dự phòng,Provisions,provisions,1956402141.0,-188411342.0,-614968120.0,1023141411.0,-244910082.0,587093823.0,-265721087.0,441052559.0
+Lãi/lỗ chênh lệch tỷ giá hối đoái do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ,Unrealized foreign exchange gain/(loss),unrealized_foreign_exchange_gain_loss,13018911.0,-20890557.0,-1870258.0,5260309.0,-39019066.0,43255.0,122756879.0,-11334002.0
+Lãi/(lỗ) từ thanh lý tài sản cố định,Profit/loss from liquidating fixed assets,profit_loss_from_liquidating_fixed_assets,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+(Lãi)/lỗ từ hoạt động đầu tư,Profit/loss from investing activities,profit_loss_from_investing_activities,-27143823106.0,-23422381229.0,-22910044891.0,-23530811578.0,-27788482556.0,-22069503799.0,-23271613466.0,-20373172392.0
+Chi phí lãi vay,Interest expense,interest_expense,0.0,341175341.0,867956166.0,1691945206.0,1980761646.0,1165580821.0,1158042300.0,568507573.0
+Thu lãi và cổ tức,Interest income and dividend,interest_income_and_dividend,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Lợi nhuận/(lỗ) từ hoạt động kinh doanh trước những thay đổi vốn lưu động,Operating profit/(loss) before changes in Working Capital,operating_profit_loss_before_changes_in_working_capital,90681107896.0,84550253866.0,67504610357.0,30974495865.0,77655687116.0,51283846211.0,74026975806.0,47061712705.0
+(Tăng)/giảm các khoản phải thu,(Increase)/decrease in receivables,increase_decrease_in_receivables,9659862629.0,-38010266741.0,-2232249452.0,61276736881.0,-84734852951.0,58008734064.0,-27135773269.0,10708351535.0
+(Tăng)/giảm hàng tồn kho,(Increase)/decrease in inventories,increase_decrease_in_inventories,-16437177294.0,14288908573.0,-24291628330.0,36808645015.0,27176337540.0,-73362700530.0,15150667032.0,49598082199.0
+Tăng/(giảm) các khoản phải trả,Increase/(decrease) in payables,increase_decrease_in_payables,17986450103.0,-22636797652.0,-15089951652.0,16979476201.0,35767262837.0,-27324402857.0,38380344178.0,-11526764567.0
+(Tăng)/giảm chi phí trả trước,(Increase)/decrease in prepaid expenses,increase_decrease_in_prepaid_expenses,6831310165.0,-12457943391.0,-322155483.0,2546967374.0,1339839753.0,4301868854.0,419529945.0,-5146570289.0
+Tiền lãi vay đã trả,Interest paid,interest_paid,0.0,-734331507.0,-1493389042.0,-3089776843.0,-704219178.0,-1181105347.0,-446576496.0,-130502575.0
+Thuế thu nhập doanh nghiệp đã nộp,Corporate Income Tax paid,corporate_income_tax_paid,-10049276598.0,-8677024607.0,-17166807608.0,-6290447691.0,0.0,-6508155003.0,-12703935954.0,0.0
+Tiền thu khác từ hoạt động kinh doanh,Other receipts from operating activities,other_receipts_from_operating_activities,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Tiền chi khác cho hoạt động kinh doanh,Other payments on operating activities,other_payments_on_operating_activities,-2257868033.0,-14632870066.0,-7020880316.0,-2333540282.0,-219750956.0,-14887460713.0,-7111763113.0,-7046789886.0
+Lưu chuyển tiền tệ ròng từ các hoạt động sản xuất kinh doanh,Net cash inflows/(outflows) from operating activities,net_cash_inflows_outflows_from_operating_activities,96414408868.0,1689928475.0,-112451526.0,136872556520.0,56280304161.0,-9669375321.0,80579468129.0,83517519122.0
+"Tiền chi để mua sắm, xây dựng TSCĐ và các tài sản dài hạn khác",Purchases of fixed assets and other long term assets,purchases_of_fixed_assets_and_other_long_term_assets,-52732654957.0,-67532612608.0,-17360246068.0,-62847309994.0,-38422961941.0,-55521185439.0,-42800424606.0,-17378075221.0
+"Tiền thu từ thanh lý, nhượng bán TSCĐ và các tài sản dài hạn khác",Proceeds from disposal of fixed assets,proceeds_from_disposal_of_fixed_assets,-1460975000.0,1626072500.0,2123753045.0,1377527500.0,-1149039500.0,1348587500.0,1011862000.0,912440080.0
+"Tiền chi cho vay, mua các công cụ nợ của đơn vị khác","Loans granted, purchases of debt instruments",loans_granted_purchases_of_debt_instruments,-140000000000.0,-720000000000.0,-310000000000.0,-534000000000.0,-110000000000.0,-795000000000.0,-310000000000.0,-600000000000.0
+"Tiền thu hồi cho vay, bán lại các công cụ nợ của đơn vị khác","Collection of loans, proceeds from sales of debts instruments",collection_of_loans_proceeds_from_sales_of_debts_instruments,205000000000.0,825000000000.0,428000000000.0,540000000000.0,135000000000.0,793000000000.0,345100000000.0,435000000000.0
+Tiền chi đầu tư góp vốn vào đơn vị khác,Investments in other entities,investments_in_other_entities,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Tiền thu hồi đầu tư góp vốn vào đơn vị khác,Proceeds from divestment in other entities,proceeds_from_divestment_in_other_entities,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia",Dividends and interest received,dividends_and_interest_received,10958826046.0,49833626010.0,15443220908.0,33279092138.0,4982052512.0,39058289957.0,17105868763.0,20370078004.0
+Lưu chuyển tiền thuần từ hoạt động đầu tư,Net cash inflows/(outflows) from investing activities,net_cash_inflows_outflows_from_investing_activities,21765196089.0,88927085902.0,118206727885.0,-22190690356.0,-9589948929.0,-17114307982.0,10417306157.0,-161095557137.0
+"Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu",Proceeds from issue of shares,proceeds_from_issue_of_shares,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"Tiền chi trả vốn góp cho các chủ sở hữu, mua lại cổ phiếu của doanh nghiệp đã phát hành",Payments for share returns and repurchases,payments_for_share_returns_and_repurchases,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Tiền thu được các khoản đi vay,Proceeds from loans,proceeds_from_loans,0.0,0.0,0.0,57000000000.0,78000000000.0,150000000000.0,34000000000.0,74181188834.0
+Tiền trả nợ gốc vay,Repayment of loans,repayment_of_loans,0.0,-67000000000.0,-60000000000.0,-158000000000.0,-14000000000.0,-85000000000.0,-30000000000.0,110000000000.0
+Tiền trả nợ gốc thuê tài chính,Finance lease principal payments,finance_lease_principal_payments,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"Cổ tức, lợi nhuận đã trả cho chủ sở hữu",Dividends paid,dividends_paid,-110000000000.0,0.0,-110000000000.0,0.0,-110000000000.0,0.0,-110000000000.0,-110000000000.0
+Tiền lãi đã nhận,"Interests, dividends, profits received",interests_dividends_profits_received,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Lưu chuyển tiền thuần từ hoạt động tài chính,Net cash inflows/(outflows) from financing activities,net_cash_inflows_outflows_from_financing_activities,-110000000000.0,-67000000000.0,-170000000000.0,-101000000000.0,-46000000000.0,65000000000.0,-106000000000.0,74181188834.0
+Lưu chuyển tiền thuần trong kỳ,Net increase in cash and cash equivalents,net_increase_in_cash_and_cash_equivalents,8179604957.0,23617014377.0,-51905723641.0,13681866164.0,690355232.0,38216316697.0,-15003225714.0,-3396849181.0
+Tiền và tương đương tiền đầu kỳ,Cash and cash equivalents at the beginning of period,cash_and_cash_equivalents_at_the_beginning_of_period,60567581555.0,36950567178.0,88856290819.0,75174424655.0,74484069423.0,36267752726.0,51270533280.0,54667698551.0
+Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ,Effect of foreign exchange differences,effect_of_foreign_exchange_differences,0.0,0.0,0.0,0.0,0.0,0.0,445160.0,-316090.0
+Tiền và tương đương tiền cuối kỳ,Cash and cash equivalents at the end of period,cash_and_cash_equivalents_at_the_end_of_period,68747186512.0,60567581555.0,36950567178.0,88856290819.0,75174424655.0,74484069423.0,36267752726.0,51270533280.0
+Phân bổ lợi thế thương mại,Amortization of goodwill,amortization_of_goodwill,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Các khoản điều chỉnh khác,Other adjustments,other_adjustments,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+(Tăng)/giảm chứng khoán kinh doanh,(Increase)/decrease in trading securities,increase_decrease_in_trading_securities,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

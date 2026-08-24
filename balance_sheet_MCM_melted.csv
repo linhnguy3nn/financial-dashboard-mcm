@@ -1,0 +1,977 @@
+﻿item,item_en,item_id,quarter,value,Ticker,Updated_at
+TÀI SẢN NGẮN HẠN,CURRENT ASSETS,current_assets,2026-Q2,1831607937002.0,MCM,2026-08-23 19:35:01
+Tiền và tương đương tiền,Cash and cash equivalents,cash_and_cash_equivalents,2026-Q2,68747186512.0,MCM,2026-08-23 19:35:01
+Tiền,Cash,cash,2026-Q2,68747186512.0,MCM,2026-08-23 19:35:01
+Các khoản tương đương tiền,Cash equivalents,cash_equivalents,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Đầu tư ngắn hạn,Short-term investments,short_term_investments,2026-Q2,1329790095897.0,MCM,2026-08-23 19:35:01
+Đầu tư ngắn hạn,Short-term investments,short_term_investments,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá,Provision for diminution,provision_for_diminution,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Các khoản phải thu,Accounts receivable,accounts_receivable,2026-Q2,229900195482.0,MCM,2026-08-23 19:35:01
+Phải thu khách hàng,Trade accounts receivable,trade_accounts_receivable,2026-Q2,205770375850.0,MCM,2026-08-23 19:35:01
+Trả trước người bán,Prepayments to suppliers,prepayments_to_suppliers,2026-Q2,23758315257.0,MCM,2026-08-23 19:35:01
+Phải thu nội bộ,Intercompany receivables,intercompany_receivables,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải thu hợp đồng xây dựng đang thực hiện,Construction contract in progress receivables,construction_contract_in_progress_receivables,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải thu khác,Other receivables,other_receivables,2026-Q2,526604375.0,MCM,2026-08-23 19:35:01
+Dự phòng nợ khó đòi,Provision for doubtful debts,provision_for_doubtful_debts,2026-Q2,-155100000.0,MCM,2026-08-23 19:35:01
+"Hàng tồn kho, ròng","Inventories, Net",inventories_net,2026-Q2,174286025487.0,MCM,2026-08-23 19:35:01
+Hàng tồn kho,Inventories,inventories,2026-Q2,176410449162.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá hàng tồn kho,Provision for decline in inventories,provision_for_decline_in_inventories,2026-Q2,-2124423675.0,MCM,2026-08-23 19:35:01
+Tài sản lưu động khác,Other current assets,other_current_assets,2026-Q2,22059441374.0,MCM,2026-08-23 19:35:01
+Chi phí trả trước ngắn hạn,Short-term prepayments,short_term_prepayments,2026-Q2,20854279118.0,MCM,2026-08-23 19:35:01
+Thuế GTGT được khấu trừ,VAT to be claimed,vat_to_be_claimed,2026-Q2,48549427.0,MCM,2026-08-23 19:35:01
+Phải thu thuế khác,Other taxes receivable,other_taxes_receivable,2026-Q2,1156612829.0,MCM,2026-08-23 19:35:01
+Tài sản lưu động khác,Other current assets,other_current_assets,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+TÀI SẢN DÀI HẠN,LONG-TERM ASSETS,long_term_assets,2026-Q2,822157961006.0,MCM,2026-08-23 19:35:01
+Phải thu dài hạn,Long-term trade receivables,long_term_trade_receivables,2026-Q2,55000000.0,MCM,2026-08-23 19:35:01
+Phải thu khách hàng dài hạn,Long-term trade receivables from customers,long_term_trade_receivables_from_customers,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải thu nội bộ dài hạn,Long-term intercompany receivables,long_term_intercompany_receivables,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải thu dài hạn khác,Other long-term receivables,other_long_term_receivables,2026-Q2,55000000.0,MCM,2026-08-23 19:35:01
+Dự phòng phải thu dài hạn,Provision for doubtful LT receivable,provision_for_doubtful_lt_receivable,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Tài sản cố định,Fixed assets,fixed_assets,2026-Q2,291928989666.0,MCM,2026-08-23 19:35:01
+GTCL TSCĐ hữu hình,Tangible fixed assets,tangible_fixed_assets,2026-Q2,291928989666.0,MCM,2026-08-23 19:35:01
+Nguyên giá TSCĐ hữu hình,Cost,cost,2026-Q2,1115855757487.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế TSCĐ hữu hình,Accumulated depreciation,accumulated_depreciation,2026-Q2,-823926767821.0,MCM,2026-08-23 19:35:01
+GTCL tài sản thuê tài chính,Finance lease assets,finance_lease_assets,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá tài sản thuê tài chính,Cost,cost,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế tài sản thuê tài chính,Accumulated depreciation,accumulated_depreciation,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+GTCL tài sản cố định vô hình,Intangible fixed assets,intangible_fixed_assets,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá TSCĐ vô hình,Cost,cost,2026-Q2,1000000000.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế TSCĐ vô hình,Accumulated depreciation,accumulated_depreciation,2026-Q2,-1000000000.0,MCM,2026-08-23 19:35:01
+Xây dựng cơ bản đang dang dở (trước 2015),Construction in progress (before 2015),construction_in_progress_before_2015,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Giá trị ròng tài sản đầu tư,Investment properties,investment_properties,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá tài sản đầu tư,Cost,cost,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế tài sản đầu tư,Accumulated depreciation,accumulated_depreciation,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Đầu tư dài hạn,Long-term investments,long_term_investments,2026-Q2,83719600.0,MCM,2026-08-23 19:35:01
+Đầu tư vào các công ty con,Investments in subsidiaries,investments_in_subsidiaries,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Đầu tư vào các công ty liên kết,Investments in associates,investments_in_associates,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Đầu tư dài hạn khác,Other long-term investments,other_long_term_investments,2026-Q2,83719600.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá đầu tư dài hạn,Provision for long-term investments,provision_for_long_term_investments,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Lợi thế thương mại (trước 2015),Goodwill (before 2015),goodwill_before_2015,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Tài sản dài hạn khác,Other long-term assets,other_long_term_assets,2026-Q2,5099193172.0,MCM,2026-08-23 19:35:01
+Trả trước dài hạn,Long-term prepayments,long_term_prepayments,2026-Q2,5099193172.0,MCM,2026-08-23 19:35:01
+Thuế thu nhập hoãn lại,Deferred income tax assets,deferred_income_tax_assets,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Các tài sản dài hạn khác,Other long-term assets,other_long_term_assets,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+TỔNG CỘNG TÀI SẢN,Total Assets,total_assets,2026-Q2,2653765898008.0,MCM,2026-08-23 19:35:01
+NỢ PHẢI TRẢ,Liabilities,liabilities,2026-Q2,332676836741.0,MCM,2026-08-23 19:35:01
+Nợ ngắn hạn,Current liabilities,current_liabilities,2026-Q2,329755833913.0,MCM,2026-08-23 19:35:01
+Vay ngắn hạn,Short-term borrowings,short_term_borrowings,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải trả người bán,Trade accounts payable,trade_accounts_payable,2026-Q2,156422300777.0,MCM,2026-08-23 19:35:01
+Người mua trả tiền trước,Advances from customers,advances_from_customers,2026-Q2,2588015873.0,MCM,2026-08-23 19:35:01
+Thuế và các khoản phải trả Nhà nước,Taxes and other payable to State Budget,taxes_and_other_payable_to_state_budget,2026-Q2,26198766091.0,MCM,2026-08-23 19:35:01
+Phải trả người lao động,Payable to employees,payable_to_employees,2026-Q2,12491564977.0,MCM,2026-08-23 19:35:01
+Chi phí phải trả,Accrued expenses,accrued_expenses,2026-Q2,105259920081.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ,Intercompany payables,intercompany_payables,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải trả về xây dựng cơ bản,Construction contract in progress payables,construction_contract_in_progress_payables,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải trả khác,Other payables,other_payables,2026-Q2,2811232727.0,MCM,2026-08-23 19:35:01
+Dự phòng các khoản phải trả ngắn hạn,Provision for ST liabilities,provision_for_st_liabilities,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+"Quỹ khen thưởng, phúc lợi",Bonus and welfare funds,bonus_and_welfare_funds,2026-Q2,23984033387.0,MCM,2026-08-23 19:35:01
+Nợ dài hạn,Long-term liabilities,long_term_liabilities,2026-Q2,2921002828.0,MCM,2026-08-23 19:35:01
+Phải trả nhà cung cấp dài hạn,Long-term trade payables,long_term_trade_payables,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ dài hạn,Long-term intercompany payables,long_term_intercompany_payables,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải trả dài hạn khác,Other long-term payables,other_long_term_payables,2026-Q2,564880966.0,MCM,2026-08-23 19:35:01
+Vay dài hạn,Long-term borrowings,long_term_borrowings,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Thuế thu nhập hoãn lại,Deferred income tax liabilities,deferred_income_tax_liabilities,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Dự phòng trợ cấp thôi việc,Provision for severance allowances,provision_for_severance_allowances,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Dự phòng các khoản nợ dài hạn,Provision for long-term liabilities,provision_for_long_term_liabilities,2026-Q2,2356121862.0,MCM,2026-08-23 19:35:01
+Doanh thu chưa thực hiện,Deferred revenue,deferred_revenue,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Quỹ phát triển khoa học công nghệ,Technology-science development fund,technology_science_development_fund,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Vốn chủ sở hữu,Owner's Equity,owners_equity,2026-Q2,2321089061267.0,MCM,2026-08-23 19:35:01
+Vốn và các quỹ,Capital and reserves,capital_and_reserves,2026-Q2,2321089061267.0,MCM,2026-08-23 19:35:01
+Vốn góp,Paid-in capital,paid_in_capital,2026-Q2,1100000000000.0,MCM,2026-08-23 19:35:01
+Thặng dư vốn cổ phần,Share premium,share_premium,2026-Q2,817274340000.0,MCM,2026-08-23 19:35:01
+Vốn khác,Owner's other capital,owners_other_capital,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu quỹ,Treasury shares,treasury_shares,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Chênh lệch đánh giá lại tài sản,Differences upon asset revaluation,differences_upon_asset_revaluation,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Chênh lệch tỷ giá,Foreign exchange differences,foreign_exchange_differences,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Quỹ đầu tư và phát triển,Investment and development funds,investment_and_development_funds,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Quỹ dự phòng tài chính,Financial reserve funds,financial_reserve_funds,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Quỹ khác,Other funds,other_funds,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Lãi chưa phân phối,Undistributed earnings,undistributed_earnings,2026-Q2,403814721267.0,MCM,2026-08-23 19:35:01
+Quỹ hỗ trợ sắp xếp doanh nghiệp,Enterprise arrangement fund,enterprise_arrangement_fund,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Vốn Ngân sách nhà nước và quỹ khác,Budget sources and other funds,budget_sources_and_other_funds,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+"Quỹ khen thưởng, phúc lợi (trước 2010)",Bonus and welfare funds (Before 2010),bonus_and_welfare_funds_before_2010,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Vốn ngân sách nhà nước và quỹ khác,Budget sources and other funds,budget_sources_and_other_funds,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Lợi ích của cổ đông thiểu số,Minority interests (Before 2015),minority_interests_before_2015,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Tổng cộng nguồn vốn,Total resource,total_resource,2026-Q2,2653765898008.0,MCM,2026-08-23 19:35:01
+Cổ phiếu ưu đãi,Preferred shares,preferred_shares,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Đầu tư nắm giữ đến ngày đáo hạn,Held-to-maturity investment,held_to_maturity_investment,2026-Q2,1329790095897.0,MCM,2026-08-23 19:35:01
+Vốn kinh doanh ở các đơn vị trực thuộc,Paid-in capital in wholly-owned subsidiaries,paid_in_capital_in_wholly_owned_subsidiaries,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Tài sản thiếu cần xử lý,Shortage of current assets waiting for solution,shortage_of_current_assets_waiting_for_solution,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải thu cho vay ngắn hạn,Short-term loans receivables,short_term_loans_receivables,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Giao dịch mua bán lại trái phiếu Chính phủ,Government bonds purchased for resale,government_bonds_purchased_for_resale,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Trả trước người bán dài hạn,Long-term prepayments to suppliers,long_term_prepayments_to_suppliers,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải thu cho vay dài hạn,Long-term loans receivables,long_term_loans_receivables,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Tài sản dở dang dài hạn,Long-term incomplete assets,long_term_incomplete_assets,2026-Q2,459316792145.0,MCM,2026-08-23 19:35:01
+"Chi phí sản xuất, kinh doanh dở dang dài hạn",Long-term cost of work in progress,long_term_cost_of_work_in_progress,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Đầu tư nắm giữ đến ngày đáo hạn,Held-to-maturity investment,held_to_maturity_investment,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+"Thiết bị, vật tư, phụ tùng thay thế dài hạn","Long-term equipment, material and spare parts",long_term_equipment_material_and_spare_parts,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Doanh thu chưa thực hiện ngắn hạn,Short-term unrealized revenue,short_term_unrealized_revenue,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Quỹ bình ổn giá,Price stabilization fund,price_stabilization_fund,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Giao dịch mua bán lại trái phiếu chính phủ,Government bonds purchased for resale,government_bonds_purchased_for_resale,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Người mua trả tiền trước dài hạn,Long-term advances from customers,long_term_advances_from_customers,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Chi phí phải trả dài hạn,Long-term accrued expenses,long_term_accrued_expenses,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ về vốn kinh doanh,Intra-company payables for operating capital received,intra_company_payables_for_operating_capital_received,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Trái phiếu chuyển đổi,Convertible bonds,convertible_bonds,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu ưu đãi,Preferred shares,preferred_shares,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu phổ thông,Common shares,common_shares,2026-Q2,1100000000000.0,MCM,2026-08-23 19:35:01
+Quyền chọn chuyển đổi trái phiếu,Conversion options on convertible bonds,conversion_options_on_convertible_bonds,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+LNST chưa phân phối lũy kế đến cuối kỳ trước,Beginning accumulated undistributed earnings,beginning_accumulated_undistributed_earnings,2026-Q2,252051605900.0,MCM,2026-08-23 19:35:01
+LNST chưa phân phối kỳ này,Current period undistributed earnings,current_period_undistributed_earnings,2026-Q2,151763115367.0,MCM,2026-08-23 19:35:01
+Xây dựng cơ bản đang dở dang,Construction in progress,construction_in_progress,2026-Q2,459316792145.0,MCM,2026-08-23 19:35:01
+Lợi thế thương mại,Goodwill,goodwill,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Lợi ích cổ đông không kiểm soát,Minority interests,minority_interests,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+Nguồn kinh phí đã hình thành TSCĐ,Funds used for fixed asset acquisitions,funds_used_for_fixed_asset_acquisitions,2026-Q2,0.0,MCM,2026-08-23 19:35:01
+TÀI SẢN NGẮN HẠN,CURRENT ASSETS,current_assets,2026-Q1,1885091525973.0,MCM,2026-08-23 19:35:01
+Tiền và tương đương tiền,Cash and cash equivalents,cash_and_cash_equivalents,2026-Q1,60567581555.0,MCM,2026-08-23 19:35:01
+Tiền,Cash,cash,2026-Q1,60567581555.0,MCM,2026-08-23 19:35:01
+Các khoản tương đương tiền,Cash equivalents,cash_equivalents,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Đầu tư ngắn hạn,Short-term investments,short_term_investments,2026-Q1,1379341547948.0,MCM,2026-08-23 19:35:01
+Đầu tư ngắn hạn,Short-term investments,short_term_investments,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá,Provision for diminution,provision_for_diminution,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Các khoản phải thu,Accounts receivable,accounts_receivable,2026-Q1,246429899251.0,MCM,2026-08-23 19:35:01
+Phải thu khách hàng,Trade accounts receivable,trade_accounts_receivable,2026-Q1,216831610935.0,MCM,2026-08-23 19:35:01
+Trả trước người bán,Prepayments to suppliers,prepayments_to_suppliers,2026-Q1,25285544196.0,MCM,2026-08-23 19:35:01
+Phải thu nội bộ,Intercompany receivables,intercompany_receivables,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải thu hợp đồng xây dựng đang thực hiện,Construction contract in progress receivables,construction_contract_in_progress_receivables,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải thu khác,Other receivables,other_receivables,2026-Q1,4467844120.0,MCM,2026-08-23 19:35:01
+Dự phòng nợ khó đòi,Provision for doubtful debts,provision_for_doubtful_debts,2026-Q1,-155100000.0,MCM,2026-08-23 19:35:01
+"Hàng tồn kho, ròng","Inventories, Net",inventories_net,2026-Q1,169422186807.0,MCM,2026-08-23 19:35:01
+Hàng tồn kho,Inventories,inventories,2026-Q1,169991081854.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá hàng tồn kho,Provision for decline in inventories,provision_for_decline_in_inventories,2026-Q1,-568895047.0,MCM,2026-08-23 19:35:01
+Tài sản lưu động khác,Other current assets,other_current_assets,2026-Q1,25840134448.0,MCM,2026-08-23 19:35:01
+Chi phí trả trước ngắn hạn,Short-term prepayments,short_term_prepayments,2026-Q1,25659020325.0,MCM,2026-08-23 19:35:01
+Thuế GTGT được khấu trừ,VAT to be claimed,vat_to_be_claimed,2026-Q1,92238048.0,MCM,2026-08-23 19:35:01
+Phải thu thuế khác,Other taxes receivable,other_taxes_receivable,2026-Q1,88876075.0,MCM,2026-08-23 19:35:01
+Tài sản lưu động khác,Other current assets,other_current_assets,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+TÀI SẢN DÀI HẠN,LONG-TERM ASSETS,long_term_assets,2026-Q1,752378534042.0,MCM,2026-08-23 19:35:01
+Phải thu dài hạn,Long-term trade receivables,long_term_trade_receivables,2026-Q1,40000000.0,MCM,2026-08-23 19:35:01
+Phải thu khách hàng dài hạn,Long-term trade receivables from customers,long_term_trade_receivables_from_customers,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải thu nội bộ dài hạn,Long-term intercompany receivables,long_term_intercompany_receivables,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải thu dài hạn khác,Other long-term receivables,other_long_term_receivables,2026-Q1,40000000.0,MCM,2026-08-23 19:35:01
+Dự phòng phải thu dài hạn,Provision for doubtful LT receivable,provision_for_doubtful_lt_receivable,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Tài sản cố định,Fixed assets,fixed_assets,2026-Q1,303957727101.0,MCM,2026-08-23 19:35:01
+GTCL TSCĐ hữu hình,Tangible fixed assets,tangible_fixed_assets,2026-Q1,303957727101.0,MCM,2026-08-23 19:35:01
+Nguyên giá TSCĐ hữu hình,Cost,cost,2026-Q1,1113829783742.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế TSCĐ hữu hình,Accumulated depreciation,accumulated_depreciation,2026-Q1,-809872056641.0,MCM,2026-08-23 19:35:01
+GTCL tài sản thuê tài chính,Finance lease assets,finance_lease_assets,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá tài sản thuê tài chính,Cost,cost,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế tài sản thuê tài chính,Accumulated depreciation,accumulated_depreciation,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+GTCL tài sản cố định vô hình,Intangible fixed assets,intangible_fixed_assets,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá TSCĐ vô hình,Cost,cost,2026-Q1,1000000000.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế TSCĐ vô hình,Accumulated depreciation,accumulated_depreciation,2026-Q1,-1000000000.0,MCM,2026-08-23 19:35:01
+Xây dựng cơ bản đang dang dở (trước 2015),Construction in progress (before 2015),construction_in_progress_before_2015,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Giá trị ròng tài sản đầu tư,Investment properties,investment_properties,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá tài sản đầu tư,Cost,cost,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế tài sản đầu tư,Accumulated depreciation,accumulated_depreciation,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Đầu tư dài hạn,Long-term investments,long_term_investments,2026-Q1,83719600.0,MCM,2026-08-23 19:35:01
+Đầu tư vào các công ty con,Investments in subsidiaries,investments_in_subsidiaries,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Đầu tư vào các công ty liên kết,Investments in associates,investments_in_associates,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Đầu tư dài hạn khác,Other long-term investments,other_long_term_investments,2026-Q1,83719600.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá đầu tư dài hạn,Provision for long-term investments,provision_for_long_term_investments,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Lợi thế thương mại (trước 2015),Goodwill (before 2015),goodwill_before_2015,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Tài sản dài hạn khác,Other long-term assets,other_long_term_assets,2026-Q1,6122722130.0,MCM,2026-08-23 19:35:01
+Trả trước dài hạn,Long-term prepayments,long_term_prepayments,2026-Q1,6122722130.0,MCM,2026-08-23 19:35:01
+Thuế thu nhập hoãn lại,Deferred income tax assets,deferred_income_tax_assets,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Các tài sản dài hạn khác,Other long-term assets,other_long_term_assets,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+TỔNG CỘNG TÀI SẢN,Total Assets,total_assets,2026-Q1,2637470060015.0,MCM,2026-08-23 19:35:01
+NỢ PHẢI TRẢ,Liabilities,liabilities,2026-Q1,286037412452.0,MCM,2026-08-23 19:35:01
+Nợ ngắn hạn,Current liabilities,current_liabilities,2026-Q1,283016857964.0,MCM,2026-08-23 19:35:01
+Vay ngắn hạn,Short-term borrowings,short_term_borrowings,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải trả người bán,Trade accounts payable,trade_accounts_payable,2026-Q1,130497592617.0,MCM,2026-08-23 19:35:01
+Người mua trả tiền trước,Advances from customers,advances_from_customers,2026-Q1,5399781105.0,MCM,2026-08-23 19:35:01
+Thuế và các khoản phải trả Nhà nước,Taxes and other payable to State Budget,taxes_and_other_payable_to_state_budget,2026-Q1,34379225493.0,MCM,2026-08-23 19:35:01
+Phải trả người lao động,Payable to employees,payable_to_employees,2026-Q1,10424323499.0,MCM,2026-08-23 19:35:01
+Chi phí phải trả,Accrued expenses,accrued_expenses,2026-Q1,83411232570.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ,Intercompany payables,intercompany_payables,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải trả về xây dựng cơ bản,Construction contract in progress payables,construction_contract_in_progress_payables,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải trả khác,Other payables,other_payables,2026-Q1,1569939393.0,MCM,2026-08-23 19:35:01
+Dự phòng các khoản phải trả ngắn hạn,Provision for ST liabilities,provision_for_st_liabilities,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+"Quỹ khen thưởng, phúc lợi",Bonus and welfare funds,bonus_and_welfare_funds,2026-Q1,17334763287.0,MCM,2026-08-23 19:35:01
+Nợ dài hạn,Long-term liabilities,long_term_liabilities,2026-Q1,3020554488.0,MCM,2026-08-23 19:35:01
+Phải trả nhà cung cấp dài hạn,Long-term trade payables,long_term_trade_payables,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ dài hạn,Long-term intercompany payables,long_term_intercompany_payables,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải trả dài hạn khác,Other long-term payables,other_long_term_payables,2026-Q1,564880966.0,MCM,2026-08-23 19:35:01
+Vay dài hạn,Long-term borrowings,long_term_borrowings,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Thuế thu nhập hoãn lại,Deferred income tax liabilities,deferred_income_tax_liabilities,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Dự phòng trợ cấp thôi việc,Provision for severance allowances,provision_for_severance_allowances,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Dự phòng các khoản nợ dài hạn,Provision for long-term liabilities,provision_for_long_term_liabilities,2026-Q1,2455673522.0,MCM,2026-08-23 19:35:01
+Doanh thu chưa thực hiện,Deferred revenue,deferred_revenue,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Quỹ phát triển khoa học công nghệ,Technology-science development fund,technology_science_development_fund,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Vốn chủ sở hữu,Owner's Equity,owners_equity,2026-Q1,2351432647563.0,MCM,2026-08-23 19:35:01
+Vốn và các quỹ,Capital and reserves,capital_and_reserves,2026-Q1,2351432647563.0,MCM,2026-08-23 19:35:01
+Vốn góp,Paid-in capital,paid_in_capital,2026-Q1,1100000000000.0,MCM,2026-08-23 19:35:01
+Thặng dư vốn cổ phần,Share premium,share_premium,2026-Q1,817274340000.0,MCM,2026-08-23 19:35:01
+Vốn khác,Owner's other capital,owners_other_capital,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu quỹ,Treasury shares,treasury_shares,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Chênh lệch đánh giá lại tài sản,Differences upon asset revaluation,differences_upon_asset_revaluation,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Chênh lệch tỷ giá,Foreign exchange differences,foreign_exchange_differences,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Quỹ đầu tư và phát triển,Investment and development funds,investment_and_development_funds,2026-Q1,148775592768.0,MCM,2026-08-23 19:35:01
+Quỹ dự phòng tài chính,Financial reserve funds,financial_reserve_funds,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Quỹ khác,Other funds,other_funds,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Lãi chưa phân phối,Undistributed earnings,undistributed_earnings,2026-Q1,285382714795.0,MCM,2026-08-23 19:35:01
+Quỹ hỗ trợ sắp xếp doanh nghiệp,Enterprise arrangement fund,enterprise_arrangement_fund,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Vốn Ngân sách nhà nước và quỹ khác,Budget sources and other funds,budget_sources_and_other_funds,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+"Quỹ khen thưởng, phúc lợi (trước 2010)",Bonus and welfare funds (Before 2010),bonus_and_welfare_funds_before_2010,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Vốn ngân sách nhà nước và quỹ khác,Budget sources and other funds,budget_sources_and_other_funds,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Lợi ích của cổ đông thiểu số,Minority interests (Before 2015),minority_interests_before_2015,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Tổng cộng nguồn vốn,Total resource,total_resource,2026-Q1,2637470060015.0,MCM,2026-08-23 19:35:01
+Cổ phiếu ưu đãi,Preferred shares,preferred_shares,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Đầu tư nắm giữ đến ngày đáo hạn,Held-to-maturity investment,held_to_maturity_investment,2026-Q1,1379341547948.0,MCM,2026-08-23 19:35:01
+Vốn kinh doanh ở các đơn vị trực thuộc,Paid-in capital in wholly-owned subsidiaries,paid_in_capital_in_wholly_owned_subsidiaries,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Tài sản thiếu cần xử lý,Shortage of current assets waiting for solution,shortage_of_current_assets_waiting_for_solution,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải thu cho vay ngắn hạn,Short-term loans receivables,short_term_loans_receivables,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Giao dịch mua bán lại trái phiếu Chính phủ,Government bonds purchased for resale,government_bonds_purchased_for_resale,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Trả trước người bán dài hạn,Long-term prepayments to suppliers,long_term_prepayments_to_suppliers,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải thu cho vay dài hạn,Long-term loans receivables,long_term_loans_receivables,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Tài sản dở dang dài hạn,Long-term incomplete assets,long_term_incomplete_assets,2026-Q1,376380133801.0,MCM,2026-08-23 19:35:01
+"Chi phí sản xuất, kinh doanh dở dang dài hạn",Long-term cost of work in progress,long_term_cost_of_work_in_progress,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Đầu tư nắm giữ đến ngày đáo hạn,Held-to-maturity investment,held_to_maturity_investment,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+"Thiết bị, vật tư, phụ tùng thay thế dài hạn","Long-term equipment, material and spare parts",long_term_equipment_material_and_spare_parts,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Doanh thu chưa thực hiện ngắn hạn,Short-term unrealized revenue,short_term_unrealized_revenue,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Quỹ bình ổn giá,Price stabilization fund,price_stabilization_fund,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Giao dịch mua bán lại trái phiếu chính phủ,Government bonds purchased for resale,government_bonds_purchased_for_resale,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Người mua trả tiền trước dài hạn,Long-term advances from customers,long_term_advances_from_customers,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Chi phí phải trả dài hạn,Long-term accrued expenses,long_term_accrued_expenses,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ về vốn kinh doanh,Intra-company payables for operating capital received,intra_company_payables_for_operating_capital_received,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Trái phiếu chuyển đổi,Convertible bonds,convertible_bonds,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu ưu đãi,Preferred shares,preferred_shares,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu phổ thông,Common shares,common_shares,2026-Q1,1100000000000.0,MCM,2026-08-23 19:35:01
+Quyền chọn chuyển đổi trái phiếu,Conversion options on convertible bonds,conversion_options_on_convertible_bonds,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+LNST chưa phân phối lũy kế đến cuối kỳ trước,Beginning accumulated undistributed earnings,beginning_accumulated_undistributed_earnings,2026-Q1,213276013132.0,MCM,2026-08-23 19:35:01
+LNST chưa phân phối kỳ này,Current period undistributed earnings,current_period_undistributed_earnings,2026-Q1,72106701663.0,MCM,2026-08-23 19:35:01
+Xây dựng cơ bản đang dở dang,Construction in progress,construction_in_progress,2026-Q1,376380133801.0,MCM,2026-08-23 19:35:01
+Lợi thế thương mại,Goodwill,goodwill,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Lợi ích cổ đông không kiểm soát,Minority interests,minority_interests,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+Nguồn kinh phí đã hình thành TSCĐ,Funds used for fixed asset acquisitions,funds_used_for_fixed_asset_acquisitions,2026-Q1,0.0,MCM,2026-08-23 19:35:01
+TÀI SẢN NGẮN HẠN,CURRENT ASSETS,current_assets,2025-Q4,1914762893780.0,MCM,2026-08-23 19:35:01
+Tiền và tương đương tiền,Cash and cash equivalents,cash_and_cash_equivalents,2025-Q4,36950567178.0,MCM,2026-08-23 19:35:01
+Tiền,Cash,cash,2025-Q4,36950567178.0,MCM,2026-08-23 19:35:01
+Các khoản tương đương tiền,Cash equivalents,cash_equivalents,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Đầu tư ngắn hạn,Short-term investments,short_term_investments,2025-Q4,1485127479450.0,MCM,2026-08-23 19:35:01
+Đầu tư ngắn hạn,Short-term investments,short_term_investments,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá,Provision for diminution,provision_for_diminution,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Các khoản phải thu,Accounts receivable,accounts_receivable,2025-Q4,194100388409.0,MCM,2026-08-23 19:35:01
+Phải thu khách hàng,Trade accounts receivable,trade_accounts_receivable,2025-Q4,177713966137.0,MCM,2026-08-23 19:35:01
+Trả trước người bán,Prepayments to suppliers,prepayments_to_suppliers,2025-Q4,13097812458.0,MCM,2026-08-23 19:35:01
+Phải thu nội bộ,Intercompany receivables,intercompany_receivables,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải thu hợp đồng xây dựng đang thực hiện,Construction contract in progress receivables,construction_contract_in_progress_receivables,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải thu khác,Other receivables,other_receivables,2025-Q4,3443709814.0,MCM,2026-08-23 19:35:01
+Dự phòng nợ khó đòi,Provision for doubtful debts,provision_for_doubtful_debts,2025-Q4,-155100000.0,MCM,2026-08-23 19:35:01
+"Hàng tồn kho, ròng","Inventories, Net",inventories_net,2025-Q4,183522684038.0,MCM,2026-08-23 19:35:01
+Hàng tồn kho,Inventories,inventories,2025-Q4,184554260163.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá hàng tồn kho,Provision for decline in inventories,provision_for_decline_in_inventories,2025-Q4,-1031576125.0,MCM,2026-08-23 19:35:01
+Tài sản lưu động khác,Other current assets,other_current_assets,2025-Q4,11557196145.0,MCM,2026-08-23 19:35:01
+Chi phí trả trước ngắn hạn,Short-term prepayments,short_term_prepayments,2025-Q4,11091876237.0,MCM,2026-08-23 19:35:01
+Thuế GTGT được khấu trừ,VAT to be claimed,vat_to_be_claimed,2025-Q4,199988783.0,MCM,2026-08-23 19:35:01
+Phải thu thuế khác,Other taxes receivable,other_taxes_receivable,2025-Q4,265331125.0,MCM,2026-08-23 19:35:01
+Tài sản lưu động khác,Other current assets,other_current_assets,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+TÀI SẢN DÀI HẠN,LONG-TERM ASSETS,long_term_assets,2025-Q4,765087933382.0,MCM,2026-08-23 19:35:01
+Phải thu dài hạn,Long-term trade receivables,long_term_trade_receivables,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải thu khách hàng dài hạn,Long-term trade receivables from customers,long_term_trade_receivables_from_customers,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải thu nội bộ dài hạn,Long-term intercompany receivables,long_term_intercompany_receivables,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải thu dài hạn khác,Other long-term receivables,other_long_term_receivables,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Dự phòng phải thu dài hạn,Provision for doubtful LT receivable,provision_for_doubtful_lt_receivable,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Tài sản cố định,Fixed assets,fixed_assets,2025-Q4,311762245291.0,MCM,2026-08-23 19:35:01
+GTCL TSCĐ hữu hình,Tangible fixed assets,tangible_fixed_assets,2025-Q4,311762245291.0,MCM,2026-08-23 19:35:01
+Nguyên giá TSCĐ hữu hình,Cost,cost,2025-Q4,1108675648632.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế TSCĐ hữu hình,Accumulated depreciation,accumulated_depreciation,2025-Q4,-796913403341.0,MCM,2026-08-23 19:35:01
+GTCL tài sản thuê tài chính,Finance lease assets,finance_lease_assets,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá tài sản thuê tài chính,Cost,cost,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế tài sản thuê tài chính,Accumulated depreciation,accumulated_depreciation,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+GTCL tài sản cố định vô hình,Intangible fixed assets,intangible_fixed_assets,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá TSCĐ vô hình,Cost,cost,2025-Q4,1000000000.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế TSCĐ vô hình,Accumulated depreciation,accumulated_depreciation,2025-Q4,-1000000000.0,MCM,2026-08-23 19:35:01
+Xây dựng cơ bản đang dang dở (trước 2015),Construction in progress (before 2015),construction_in_progress_before_2015,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Giá trị ròng tài sản đầu tư,Investment properties,investment_properties,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá tài sản đầu tư,Cost,cost,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế tài sản đầu tư,Accumulated depreciation,accumulated_depreciation,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Đầu tư dài hạn,Long-term investments,long_term_investments,2025-Q4,25083719600.0,MCM,2026-08-23 19:35:01
+Đầu tư vào các công ty con,Investments in subsidiaries,investments_in_subsidiaries,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Đầu tư vào các công ty liên kết,Investments in associates,investments_in_associates,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Đầu tư dài hạn khác,Other long-term investments,other_long_term_investments,2025-Q4,83719600.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá đầu tư dài hạn,Provision for long-term investments,provision_for_long_term_investments,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Lợi thế thương mại (trước 2015),Goodwill (before 2015),goodwill_before_2015,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Tài sản dài hạn khác,Other long-term assets,other_long_term_assets,2025-Q4,8163453014.0,MCM,2026-08-23 19:35:01
+Trả trước dài hạn,Long-term prepayments,long_term_prepayments,2025-Q4,8163453014.0,MCM,2026-08-23 19:35:01
+Thuế thu nhập hoãn lại,Deferred income tax assets,deferred_income_tax_assets,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Các tài sản dài hạn khác,Other long-term assets,other_long_term_assets,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+TỔNG CỘNG TÀI SẢN,Total Assets,total_assets,2025-Q4,2679850827162.0,MCM,2026-08-23 19:35:01
+NỢ PHẢI TRẢ,Liabilities,liabilities,2025-Q4,400524881262.0,MCM,2026-08-23 19:35:01
+Nợ ngắn hạn,Current liabilities,current_liabilities,2025-Q4,397449864751.0,MCM,2026-08-23 19:35:01
+Vay ngắn hạn,Short-term borrowings,short_term_borrowings,2025-Q4,67000000000.0,MCM,2026-08-23 19:35:01
+Phải trả người bán,Trade accounts payable,trade_accounts_payable,2025-Q4,197883588547.0,MCM,2026-08-23 19:35:01
+Người mua trả tiền trước,Advances from customers,advances_from_customers,2025-Q4,3806586265.0,MCM,2026-08-23 19:35:01
+Thuế và các khoản phải trả Nhà nước,Taxes and other payable to State Budget,taxes_and_other_payable_to_state_budget,2025-Q4,11985048750.0,MCM,2026-08-23 19:35:01
+Phải trả người lao động,Payable to employees,payable_to_employees,2025-Q4,16288702347.0,MCM,2026-08-23 19:35:01
+Chi phí phải trả,Accrued expenses,accrued_expenses,2025-Q4,75116091170.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ,Intercompany payables,intercompany_payables,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải trả về xây dựng cơ bản,Construction contract in progress payables,construction_contract_in_progress_payables,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải trả khác,Other payables,other_payables,2025-Q4,1418947560.0,MCM,2026-08-23 19:35:01
+Dự phòng các khoản phải trả ngắn hạn,Provision for ST liabilities,provision_for_st_liabilities,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+"Quỹ khen thưởng, phúc lợi",Bonus and welfare funds,bonus_and_welfare_funds,2025-Q4,23950900112.0,MCM,2026-08-23 19:35:01
+Nợ dài hạn,Long-term liabilities,long_term_liabilities,2025-Q4,3075016511.0,MCM,2026-08-23 19:35:01
+Phải trả nhà cung cấp dài hạn,Long-term trade payables,long_term_trade_payables,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ dài hạn,Long-term intercompany payables,long_term_intercompany_payables,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải trả dài hạn khác,Other long-term payables,other_long_term_payables,2025-Q4,614465489.0,MCM,2026-08-23 19:35:01
+Vay dài hạn,Long-term borrowings,long_term_borrowings,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Thuế thu nhập hoãn lại,Deferred income tax liabilities,deferred_income_tax_liabilities,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Dự phòng trợ cấp thôi việc,Provision for severance allowances,provision_for_severance_allowances,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Dự phòng các khoản nợ dài hạn,Provision for long-term liabilities,provision_for_long_term_liabilities,2025-Q4,2460551022.0,MCM,2026-08-23 19:35:01
+Doanh thu chưa thực hiện,Deferred revenue,deferred_revenue,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Quỹ phát triển khoa học công nghệ,Technology-science development fund,technology_science_development_fund,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Vốn chủ sở hữu,Owner's Equity,owners_equity,2025-Q4,2279325945900.0,MCM,2026-08-23 19:35:01
+Vốn và các quỹ,Capital and reserves,capital_and_reserves,2025-Q4,2279325945900.0,MCM,2026-08-23 19:35:01
+Vốn góp,Paid-in capital,paid_in_capital,2025-Q4,1100000000000.0,MCM,2026-08-23 19:35:01
+Thặng dư vốn cổ phần,Share premium,share_premium,2025-Q4,817274340000.0,MCM,2026-08-23 19:35:01
+Vốn khác,Owner's other capital,owners_other_capital,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu quỹ,Treasury shares,treasury_shares,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Chênh lệch đánh giá lại tài sản,Differences upon asset revaluation,differences_upon_asset_revaluation,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Chênh lệch tỷ giá,Foreign exchange differences,foreign_exchange_differences,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Quỹ đầu tư và phát triển,Investment and development funds,investment_and_development_funds,2025-Q4,148775592768.0,MCM,2026-08-23 19:35:01
+Quỹ dự phòng tài chính,Financial reserve funds,financial_reserve_funds,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Quỹ khác,Other funds,other_funds,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Lãi chưa phân phối,Undistributed earnings,undistributed_earnings,2025-Q4,213276013132.0,MCM,2026-08-23 19:35:01
+Quỹ hỗ trợ sắp xếp doanh nghiệp,Enterprise arrangement fund,enterprise_arrangement_fund,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Vốn Ngân sách nhà nước và quỹ khác,Budget sources and other funds,budget_sources_and_other_funds,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+"Quỹ khen thưởng, phúc lợi (trước 2010)",Bonus and welfare funds (Before 2010),bonus_and_welfare_funds_before_2010,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Vốn ngân sách nhà nước và quỹ khác,Budget sources and other funds,budget_sources_and_other_funds,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Lợi ích của cổ đông thiểu số,Minority interests (Before 2015),minority_interests_before_2015,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Tổng cộng nguồn vốn,Total resource,total_resource,2025-Q4,2679850827162.0,MCM,2026-08-23 19:35:01
+Cổ phiếu ưu đãi,Preferred shares,preferred_shares,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Đầu tư nắm giữ đến ngày đáo hạn,Held-to-maturity investment,held_to_maturity_investment,2025-Q4,1485127479450.0,MCM,2026-08-23 19:35:01
+Vốn kinh doanh ở các đơn vị trực thuộc,Paid-in capital in wholly-owned subsidiaries,paid_in_capital_in_wholly_owned_subsidiaries,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Tài sản thiếu cần xử lý,Shortage of current assets waiting for solution,shortage_of_current_assets_waiting_for_solution,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải thu cho vay ngắn hạn,Short-term loans receivables,short_term_loans_receivables,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Giao dịch mua bán lại trái phiếu Chính phủ,Government bonds purchased for resale,government_bonds_purchased_for_resale,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Trả trước người bán dài hạn,Long-term prepayments to suppliers,long_term_prepayments_to_suppliers,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải thu cho vay dài hạn,Long-term loans receivables,long_term_loans_receivables,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Tài sản dở dang dài hạn,Long-term incomplete assets,long_term_incomplete_assets,2025-Q4,354905908560.0,MCM,2026-08-23 19:35:01
+"Chi phí sản xuất, kinh doanh dở dang dài hạn",Long-term cost of work in progress,long_term_cost_of_work_in_progress,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Đầu tư nắm giữ đến ngày đáo hạn,Held-to-maturity investment,held_to_maturity_investment,2025-Q4,25000000000.0,MCM,2026-08-23 19:35:01
+"Thiết bị, vật tư, phụ tùng thay thế dài hạn","Long-term equipment, material and spare parts",long_term_equipment_material_and_spare_parts,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Doanh thu chưa thực hiện ngắn hạn,Short-term unrealized revenue,short_term_unrealized_revenue,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Quỹ bình ổn giá,Price stabilization fund,price_stabilization_fund,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Giao dịch mua bán lại trái phiếu chính phủ,Government bonds purchased for resale,government_bonds_purchased_for_resale,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Người mua trả tiền trước dài hạn,Long-term advances from customers,long_term_advances_from_customers,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Chi phí phải trả dài hạn,Long-term accrued expenses,long_term_accrued_expenses,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ về vốn kinh doanh,Intra-company payables for operating capital received,intra_company_payables_for_operating_capital_received,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Trái phiếu chuyển đổi,Convertible bonds,convertible_bonds,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu ưu đãi,Preferred shares,preferred_shares,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu phổ thông,Common shares,common_shares,2025-Q4,1100000000000.0,MCM,2026-08-23 19:35:01
+Quyền chọn chuyển đổi trái phiếu,Conversion options on convertible bonds,conversion_options_on_convertible_bonds,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+LNST chưa phân phối lũy kế đến cuối kỳ trước,Beginning accumulated undistributed earnings,beginning_accumulated_undistributed_earnings,2025-Q4,129133690202.0,MCM,2026-08-23 19:35:01
+LNST chưa phân phối kỳ này,Current period undistributed earnings,current_period_undistributed_earnings,2025-Q4,84142322930.0,MCM,2026-08-23 19:35:01
+Xây dựng cơ bản đang dở dang,Construction in progress,construction_in_progress,2025-Q4,354905908560.0,MCM,2026-08-23 19:35:01
+Lợi thế thương mại,Goodwill,goodwill,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Lợi ích cổ đông không kiểm soát,Minority interests,minority_interests,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+Nguồn kinh phí đã hình thành TSCĐ,Funds used for fixed asset acquisitions,funds_used_for_fixed_asset_acquisitions,2025-Q4,0.0,MCM,2026-08-23 19:35:01
+TÀI SẢN NGẮN HẠN,CURRENT ASSETS,current_assets,2025-Q3,1997748979621.0,MCM,2026-08-23 19:35:01
+Tiền và tương đương tiền,Cash and cash equivalents,cash_and_cash_equivalents,2025-Q3,88856290819.0,MCM,2026-08-23 19:35:01
+Tiền,Cash,cash,2025-Q3,23856290819.0,MCM,2026-08-23 19:35:01
+Các khoản tương đương tiền,Cash equivalents,cash_equivalents,2025-Q3,65000000000.0,MCM,2026-08-23 19:35:01
+Đầu tư ngắn hạn,Short-term investments,short_term_investments,2025-Q3,1484000000000.0,MCM,2026-08-23 19:35:01
+Đầu tư ngắn hạn,Short-term investments,short_term_investments,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá,Provision for diminution,provision_for_diminution,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Các khoản phải thu,Accounts receivable,accounts_receivable,2025-Q3,247164296342.0,MCM,2026-08-23 19:35:01
+Phải thu khách hàng,Trade accounts receivable,trade_accounts_receivable,2025-Q3,181029996024.0,MCM,2026-08-23 19:35:01
+Trả trước người bán,Prepayments to suppliers,prepayments_to_suppliers,2025-Q3,20414493825.0,MCM,2026-08-23 19:35:01
+Phải thu nội bộ,Intercompany receivables,intercompany_receivables,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải thu hợp đồng xây dựng đang thực hiện,Construction contract in progress receivables,construction_contract_in_progress_receivables,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải thu khác,Other receivables,other_receivables,2025-Q3,45874906493.0,MCM,2026-08-23 19:35:01
+Dự phòng nợ khó đòi,Provision for doubtful debts,provision_for_doubtful_debts,2025-Q3,-155100000.0,MCM,2026-08-23 19:35:01
+"Hàng tồn kho, ròng","Inventories, Net",inventories_net,2025-Q3,168600468586.0,MCM,2026-08-23 19:35:01
+Hàng tồn kho,Inventories,inventories,2025-Q3,170556054770.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá hàng tồn kho,Provision for decline in inventories,provision_for_decline_in_inventories,2025-Q3,-1955586184.0,MCM,2026-08-23 19:35:01
+Tài sản lưu động khác,Other current assets,other_current_assets,2025-Q3,9127923874.0,MCM,2026-08-23 19:35:01
+Chi phí trả trước ngắn hạn,Short-term prepayments,short_term_prepayments,2025-Q3,8449665483.0,MCM,2026-08-23 19:35:01
+Thuế GTGT được khấu trừ,VAT to be claimed,vat_to_be_claimed,2025-Q3,101524184.0,MCM,2026-08-23 19:35:01
+Phải thu thuế khác,Other taxes receivable,other_taxes_receivable,2025-Q3,576734207.0,MCM,2026-08-23 19:35:01
+Tài sản lưu động khác,Other current assets,other_current_assets,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+TÀI SẢN DÀI HẠN,LONG-TERM ASSETS,long_term_assets,2025-Q3,794690694092.0,MCM,2026-08-23 19:35:01
+Phải thu dài hạn,Long-term trade receivables,long_term_trade_receivables,2025-Q3,90000000.0,MCM,2026-08-23 19:35:01
+Phải thu khách hàng dài hạn,Long-term trade receivables from customers,long_term_trade_receivables_from_customers,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải thu nội bộ dài hạn,Long-term intercompany receivables,long_term_intercompany_receivables,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải thu dài hạn khác,Other long-term receivables,other_long_term_receivables,2025-Q3,90000000.0,MCM,2026-08-23 19:35:01
+Dự phòng phải thu dài hạn,Provision for doubtful LT receivable,provision_for_doubtful_lt_receivable,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Tài sản cố định,Fixed assets,fixed_assets,2025-Q3,357781584103.0,MCM,2026-08-23 19:35:01
+GTCL TSCĐ hữu hình,Tangible fixed assets,tangible_fixed_assets,2025-Q3,357781584103.0,MCM,2026-08-23 19:35:01
+Nguyên giá TSCĐ hữu hình,Cost,cost,2025-Q3,1183266050805.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế TSCĐ hữu hình,Accumulated depreciation,accumulated_depreciation,2025-Q3,-825484466702.0,MCM,2026-08-23 19:35:01
+GTCL tài sản thuê tài chính,Finance lease assets,finance_lease_assets,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá tài sản thuê tài chính,Cost,cost,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế tài sản thuê tài chính,Accumulated depreciation,accumulated_depreciation,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+GTCL tài sản cố định vô hình,Intangible fixed assets,intangible_fixed_assets,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá TSCĐ vô hình,Cost,cost,2025-Q3,1000000000.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế TSCĐ vô hình,Accumulated depreciation,accumulated_depreciation,2025-Q3,-1000000000.0,MCM,2026-08-23 19:35:01
+Xây dựng cơ bản đang dang dở (trước 2015),Construction in progress (before 2015),construction_in_progress_before_2015,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Giá trị ròng tài sản đầu tư,Investment properties,investment_properties,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá tài sản đầu tư,Cost,cost,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế tài sản đầu tư,Accumulated depreciation,accumulated_depreciation,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Đầu tư dài hạn,Long-term investments,long_term_investments,2025-Q3,90083719600.0,MCM,2026-08-23 19:35:01
+Đầu tư vào các công ty con,Investments in subsidiaries,investments_in_subsidiaries,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Đầu tư vào các công ty liên kết,Investments in associates,investments_in_associates,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Đầu tư dài hạn khác,Other long-term investments,other_long_term_investments,2025-Q3,83719600.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá đầu tư dài hạn,Provision for long-term investments,provision_for_long_term_investments,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Lợi thế thương mại (trước 2015),Goodwill (before 2015),goodwill_before_2015,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Tài sản dài hạn khác,Other long-term assets,other_long_term_assets,2025-Q3,10483508285.0,MCM,2026-08-23 19:35:01
+Trả trước dài hạn,Long-term prepayments,long_term_prepayments,2025-Q3,10483508285.0,MCM,2026-08-23 19:35:01
+Thuế thu nhập hoãn lại,Deferred income tax assets,deferred_income_tax_assets,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Các tài sản dài hạn khác,Other long-term assets,other_long_term_assets,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+TỔNG CỘNG TÀI SẢN,Total Assets,total_assets,2025-Q3,2792439673713.0,MCM,2026-08-23 19:35:01
+NỢ PHẢI TRẢ,Liabilities,liabilities,2025-Q3,460838973338.0,MCM,2026-08-23 19:35:01
+Nợ ngắn hạn,Current liabilities,current_liabilities,2025-Q3,457559548660.0,MCM,2026-08-23 19:35:01
+Vay ngắn hạn,Short-term borrowings,short_term_borrowings,2025-Q3,127000000000.0,MCM,2026-08-23 19:35:01
+Phải trả người bán,Trade accounts payable,trade_accounts_payable,2025-Q3,151137427742.0,MCM,2026-08-23 19:35:01
+Người mua trả tiền trước,Advances from customers,advances_from_customers,2025-Q3,6369317909.0,MCM,2026-08-23 19:35:01
+Thuế và các khoản phải trả Nhà nước,Taxes and other payable to State Budget,taxes_and_other_payable_to_state_budget,2025-Q3,43331069811.0,MCM,2026-08-23 19:35:01
+Phải trả người lao động,Payable to employees,payable_to_employees,2025-Q3,14833176266.0,MCM,2026-08-23 19:35:01
+Chi phí phải trả,Accrued expenses,accrued_expenses,2025-Q3,87961060654.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ,Intercompany payables,intercompany_payables,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải trả về xây dựng cơ bản,Construction contract in progress payables,construction_contract_in_progress_payables,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải trả khác,Other payables,other_payables,2025-Q3,2515127020.0,MCM,2026-08-23 19:35:01
+Dự phòng các khoản phải trả ngắn hạn,Provision for ST liabilities,provision_for_st_liabilities,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+"Quỹ khen thưởng, phúc lợi",Bonus and welfare funds,bonus_and_welfare_funds,2025-Q3,24412369258.0,MCM,2026-08-23 19:35:01
+Nợ dài hạn,Long-term liabilities,long_term_liabilities,2025-Q3,3279424678.0,MCM,2026-08-23 19:35:01
+Phải trả nhà cung cấp dài hạn,Long-term trade payables,long_term_trade_payables,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ dài hạn,Long-term intercompany payables,long_term_intercompany_payables,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải trả dài hạn khác,Other long-term payables,other_long_term_payables,2025-Q3,654969852.0,MCM,2026-08-23 19:35:01
+Vay dài hạn,Long-term borrowings,long_term_borrowings,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Thuế thu nhập hoãn lại,Deferred income tax liabilities,deferred_income_tax_liabilities,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Dự phòng trợ cấp thôi việc,Provision for severance allowances,provision_for_severance_allowances,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Dự phòng các khoản nợ dài hạn,Provision for long-term liabilities,provision_for_long_term_liabilities,2025-Q3,2624454826.0,MCM,2026-08-23 19:35:01
+Doanh thu chưa thực hiện,Deferred revenue,deferred_revenue,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Quỹ phát triển khoa học công nghệ,Technology-science development fund,technology_science_development_fund,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Vốn chủ sở hữu,Owner's Equity,owners_equity,2025-Q3,2331600700375.0,MCM,2026-08-23 19:35:01
+Vốn và các quỹ,Capital and reserves,capital_and_reserves,2025-Q3,2331600700375.0,MCM,2026-08-23 19:35:01
+Vốn góp,Paid-in capital,paid_in_capital,2025-Q3,1100000000000.0,MCM,2026-08-23 19:35:01
+Thặng dư vốn cổ phần,Share premium,share_premium,2025-Q3,817274340000.0,MCM,2026-08-23 19:35:01
+Vốn khác,Owner's other capital,owners_other_capital,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu quỹ,Treasury shares,treasury_shares,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Chênh lệch đánh giá lại tài sản,Differences upon asset revaluation,differences_upon_asset_revaluation,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Chênh lệch tỷ giá,Foreign exchange differences,foreign_exchange_differences,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Quỹ đầu tư và phát triển,Investment and development funds,investment_and_development_funds,2025-Q3,148775592768.0,MCM,2026-08-23 19:35:01
+Quỹ dự phòng tài chính,Financial reserve funds,financial_reserve_funds,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Quỹ khác,Other funds,other_funds,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Lãi chưa phân phối,Undistributed earnings,undistributed_earnings,2025-Q3,265550767607.0,MCM,2026-08-23 19:35:01
+Quỹ hỗ trợ sắp xếp doanh nghiệp,Enterprise arrangement fund,enterprise_arrangement_fund,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Vốn Ngân sách nhà nước và quỹ khác,Budget sources and other funds,budget_sources_and_other_funds,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+"Quỹ khen thưởng, phúc lợi (trước 2010)",Bonus and welfare funds (Before 2010),bonus_and_welfare_funds_before_2010,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Vốn ngân sách nhà nước và quỹ khác,Budget sources and other funds,budget_sources_and_other_funds,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Lợi ích của cổ đông thiểu số,Minority interests (Before 2015),minority_interests_before_2015,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Tổng cộng nguồn vốn,Total resource,total_resource,2025-Q3,2792439673713.0,MCM,2026-08-23 19:35:01
+Cổ phiếu ưu đãi,Preferred shares,preferred_shares,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Đầu tư nắm giữ đến ngày đáo hạn,Held-to-maturity investment,held_to_maturity_investment,2025-Q3,1484000000000.0,MCM,2026-08-23 19:35:01
+Vốn kinh doanh ở các đơn vị trực thuộc,Paid-in capital in wholly-owned subsidiaries,paid_in_capital_in_wholly_owned_subsidiaries,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Tài sản thiếu cần xử lý,Shortage of current assets waiting for solution,shortage_of_current_assets_waiting_for_solution,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải thu cho vay ngắn hạn,Short-term loans receivables,short_term_loans_receivables,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Giao dịch mua bán lại trái phiếu Chính phủ,Government bonds purchased for resale,government_bonds_purchased_for_resale,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Trả trước người bán dài hạn,Long-term prepayments to suppliers,long_term_prepayments_to_suppliers,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải thu cho vay dài hạn,Long-term loans receivables,long_term_loans_receivables,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Tài sản dở dang dài hạn,Long-term incomplete assets,long_term_incomplete_assets,2025-Q3,336251882104.0,MCM,2026-08-23 19:35:01
+"Chi phí sản xuất, kinh doanh dở dang dài hạn",Long-term cost of work in progress,long_term_cost_of_work_in_progress,2025-Q3,18061045397.0,MCM,2026-08-23 19:35:01
+Đầu tư nắm giữ đến ngày đáo hạn,Held-to-maturity investment,held_to_maturity_investment,2025-Q3,90000000000.0,MCM,2026-08-23 19:35:01
+"Thiết bị, vật tư, phụ tùng thay thế dài hạn","Long-term equipment, material and spare parts",long_term_equipment_material_and_spare_parts,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Doanh thu chưa thực hiện ngắn hạn,Short-term unrealized revenue,short_term_unrealized_revenue,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Quỹ bình ổn giá,Price stabilization fund,price_stabilization_fund,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Giao dịch mua bán lại trái phiếu chính phủ,Government bonds purchased for resale,government_bonds_purchased_for_resale,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Người mua trả tiền trước dài hạn,Long-term advances from customers,long_term_advances_from_customers,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Chi phí phải trả dài hạn,Long-term accrued expenses,long_term_accrued_expenses,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ về vốn kinh doanh,Intra-company payables for operating capital received,intra_company_payables_for_operating_capital_received,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Trái phiếu chuyển đổi,Convertible bonds,convertible_bonds,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu ưu đãi,Preferred shares,preferred_shares,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu phổ thông,Common shares,common_shares,2025-Q3,1100000000000.0,MCM,2026-08-23 19:35:01
+Quyền chọn chuyển đổi trái phiếu,Conversion options on convertible bonds,conversion_options_on_convertible_bonds,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+LNST chưa phân phối lũy kế đến cuối kỳ trước,Beginning accumulated undistributed earnings,beginning_accumulated_undistributed_earnings,2025-Q3,129133690202.0,MCM,2026-08-23 19:35:01
+LNST chưa phân phối kỳ này,Current period undistributed earnings,current_period_undistributed_earnings,2025-Q3,136417077405.0,MCM,2026-08-23 19:35:01
+Xây dựng cơ bản đang dở dang,Construction in progress,construction_in_progress,2025-Q3,318190836707.0,MCM,2026-08-23 19:35:01
+Lợi thế thương mại,Goodwill,goodwill,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Lợi ích cổ đông không kiểm soát,Minority interests,minority_interests,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+Nguồn kinh phí đã hình thành TSCĐ,Funds used for fixed asset acquisitions,funds_used_for_fixed_asset_acquisitions,2025-Q3,0.0,MCM,2026-08-23 19:35:01
+TÀI SẢN NGẮN HẠN,CURRENT ASSETS,current_assets,2025-Q2,2191805559725.0,MCM,2026-08-23 19:35:01
+Tiền và tương đương tiền,Cash and cash equivalents,cash_and_cash_equivalents,2025-Q2,75174424655.0,MCM,2026-08-23 19:35:01
+Tiền,Cash,cash,2025-Q2,75174424655.0,MCM,2026-08-23 19:35:01
+Các khoản tương đương tiền,Cash equivalents,cash_equivalents,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Đầu tư ngắn hạn,Short-term investments,short_term_investments,2025-Q2,1580000000000.0,MCM,2026-08-23 19:35:01
+Đầu tư ngắn hạn,Short-term investments,short_term_investments,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá,Provision for diminution,provision_for_diminution,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Các khoản phải thu,Accounts receivable,accounts_receivable,2025-Q2,314311687292.0,MCM,2026-08-23 19:35:01
+Phải thu khách hàng,Trade accounts receivable,trade_accounts_receivable,2025-Q2,240829797592.0,MCM,2026-08-23 19:35:01
+Trả trước người bán,Prepayments to suppliers,prepayments_to_suppliers,2025-Q2,20024889026.0,MCM,2026-08-23 19:35:01
+Phải thu nội bộ,Intercompany receivables,intercompany_receivables,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải thu hợp đồng xây dựng đang thực hiện,Construction contract in progress receivables,construction_contract_in_progress_receivables,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải thu khác,Other receivables,other_receivables,2025-Q2,53612100674.0,MCM,2026-08-23 19:35:01
+Dự phòng nợ khó đòi,Provision for doubtful debts,provision_for_doubtful_debts,2025-Q2,-155100000.0,MCM,2026-08-23 19:35:01
+"Hàng tồn kho, ròng","Inventories, Net",inventories_net,2025-Q2,212366721146.0,MCM,2026-08-23 19:35:01
+Hàng tồn kho,Inventories,inventories,2025-Q2,213526663895.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá hàng tồn kho,Provision for decline in inventories,provision_for_decline_in_inventories,2025-Q2,-1159942749.0,MCM,2026-08-23 19:35:01
+Tài sản lưu động khác,Other current assets,other_current_assets,2025-Q2,9952726632.0,MCM,2026-08-23 19:35:01
+Chi phí trả trước ngắn hạn,Short-term prepayments,short_term_prepayments,2025-Q2,8906985402.0,MCM,2026-08-23 19:35:01
+Thuế GTGT được khấu trừ,VAT to be claimed,vat_to_be_claimed,2025-Q2,112133200.0,MCM,2026-08-23 19:35:01
+Phải thu thuế khác,Other taxes receivable,other_taxes_receivable,2025-Q2,933608030.0,MCM,2026-08-23 19:35:01
+Tài sản lưu động khác,Other current assets,other_current_assets,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+TÀI SẢN DÀI HẠN,LONG-TERM ASSETS,long_term_assets,2025-Q2,708606832551.0,MCM,2026-08-23 19:35:01
+Phải thu dài hạn,Long-term trade receivables,long_term_trade_receivables,2025-Q2,90000000.0,MCM,2026-08-23 19:35:01
+Phải thu khách hàng dài hạn,Long-term trade receivables from customers,long_term_trade_receivables_from_customers,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải thu nội bộ dài hạn,Long-term intercompany receivables,long_term_intercompany_receivables,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải thu dài hạn khác,Other long-term receivables,other_long_term_receivables,2025-Q2,90000000.0,MCM,2026-08-23 19:35:01
+Dự phòng phải thu dài hạn,Provision for doubtful LT receivable,provision_for_doubtful_lt_receivable,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Tài sản cố định,Fixed assets,fixed_assets,2025-Q2,370312160572.0,MCM,2026-08-23 19:35:01
+GTCL TSCĐ hữu hình,Tangible fixed assets,tangible_fixed_assets,2025-Q2,370312160572.0,MCM,2026-08-23 19:35:01
+Nguyên giá TSCĐ hữu hình,Cost,cost,2025-Q2,1181394506963.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế TSCĐ hữu hình,Accumulated depreciation,accumulated_depreciation,2025-Q2,-811082346391.0,MCM,2026-08-23 19:35:01
+GTCL tài sản thuê tài chính,Finance lease assets,finance_lease_assets,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá tài sản thuê tài chính,Cost,cost,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế tài sản thuê tài chính,Accumulated depreciation,accumulated_depreciation,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+GTCL tài sản cố định vô hình,Intangible fixed assets,intangible_fixed_assets,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá TSCĐ vô hình,Cost,cost,2025-Q2,1000000000.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế TSCĐ vô hình,Accumulated depreciation,accumulated_depreciation,2025-Q2,-1000000000.0,MCM,2026-08-23 19:35:01
+Xây dựng cơ bản đang dang dở (trước 2015),Construction in progress (before 2015),construction_in_progress_before_2015,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Giá trị ròng tài sản đầu tư,Investment properties,investment_properties,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá tài sản đầu tư,Cost,cost,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế tài sản đầu tư,Accumulated depreciation,accumulated_depreciation,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Đầu tư dài hạn,Long-term investments,long_term_investments,2025-Q2,83719600.0,MCM,2026-08-23 19:35:01
+Đầu tư vào các công ty con,Investments in subsidiaries,investments_in_subsidiaries,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Đầu tư vào các công ty liên kết,Investments in associates,investments_in_associates,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Đầu tư dài hạn khác,Other long-term investments,other_long_term_investments,2025-Q2,83719600.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá đầu tư dài hạn,Provision for long-term investments,provision_for_long_term_investments,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Lợi thế thương mại (trước 2015),Goodwill (before 2015),goodwill_before_2015,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Tài sản dài hạn khác,Other long-term assets,other_long_term_assets,2025-Q2,12573155740.0,MCM,2026-08-23 19:35:01
+Trả trước dài hạn,Long-term prepayments,long_term_prepayments,2025-Q2,12573155740.0,MCM,2026-08-23 19:35:01
+Thuế thu nhập hoãn lại,Deferred income tax assets,deferred_income_tax_assets,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Các tài sản dài hạn khác,Other long-term assets,other_long_term_assets,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+TỔNG CỘNG TÀI SẢN,Total Assets,total_assets,2025-Q2,2900412392276.0,MCM,2026-08-23 19:35:01
+NỢ PHẢI TRẢ,Liabilities,liabilities,2025-Q2,594069534795.0,MCM,2026-08-23 19:35:01
+Nợ ngắn hạn,Current liabilities,current_liabilities,2025-Q2,590727407417.0,MCM,2026-08-23 19:35:01
+Vay ngắn hạn,Short-term borrowings,short_term_borrowings,2025-Q2,228000000000.0,MCM,2026-08-23 19:35:01
+Phải trả người bán,Trade accounts payable,trade_accounts_payable,2025-Q2,178136841394.0,MCM,2026-08-23 19:35:01
+Người mua trả tiền trước,Advances from customers,advances_from_customers,2025-Q2,4731891530.0,MCM,2026-08-23 19:35:01
+Thuế và các khoản phải trả Nhà nước,Taxes and other payable to State Budget,taxes_and_other_payable_to_state_budget,2025-Q2,43351682699.0,MCM,2026-08-23 19:35:01
+Phải trả người lao động,Payable to employees,payable_to_employees,2025-Q2,12112748924.0,MCM,2026-08-23 19:35:01
+Chi phí phải trả,Accrued expenses,accrued_expenses,2025-Q2,97022795484.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ,Intercompany payables,intercompany_payables,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải trả về xây dựng cơ bản,Construction contract in progress payables,construction_contract_in_progress_payables,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải trả khác,Other payables,other_payables,2025-Q2,3437709834.0,MCM,2026-08-23 19:35:01
+Dự phòng các khoản phải trả ngắn hạn,Provision for ST liabilities,provision_for_st_liabilities,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+"Quỹ khen thưởng, phúc lợi",Bonus and welfare funds,bonus_and_welfare_funds,2025-Q2,23933737552.0,MCM,2026-08-23 19:35:01
+Nợ dài hạn,Long-term liabilities,long_term_liabilities,2025-Q2,3342127378.0,MCM,2026-08-23 19:35:01
+Phải trả nhà cung cấp dài hạn,Long-term trade payables,long_term_trade_payables,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ dài hạn,Long-term intercompany payables,long_term_intercompany_payables,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải trả dài hạn khác,Other long-term payables,other_long_term_payables,2025-Q2,711927552.0,MCM,2026-08-23 19:35:01
+Vay dài hạn,Long-term borrowings,long_term_borrowings,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Thuế thu nhập hoãn lại,Deferred income tax liabilities,deferred_income_tax_liabilities,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Dự phòng trợ cấp thôi việc,Provision for severance allowances,provision_for_severance_allowances,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Dự phòng các khoản nợ dài hạn,Provision for long-term liabilities,provision_for_long_term_liabilities,2025-Q2,2630199826.0,MCM,2026-08-23 19:35:01
+Doanh thu chưa thực hiện,Deferred revenue,deferred_revenue,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Quỹ phát triển khoa học công nghệ,Technology-science development fund,technology_science_development_fund,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Vốn chủ sở hữu,Owner's Equity,owners_equity,2025-Q2,2306342857481.0,MCM,2026-08-23 19:35:01
+Vốn và các quỹ,Capital and reserves,capital_and_reserves,2025-Q2,2306342857481.0,MCM,2026-08-23 19:35:01
+Vốn góp,Paid-in capital,paid_in_capital,2025-Q2,1100000000000.0,MCM,2026-08-23 19:35:01
+Thặng dư vốn cổ phần,Share premium,share_premium,2025-Q2,817274340000.0,MCM,2026-08-23 19:35:01
+Vốn khác,Owner's other capital,owners_other_capital,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu quỹ,Treasury shares,treasury_shares,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Chênh lệch đánh giá lại tài sản,Differences upon asset revaluation,differences_upon_asset_revaluation,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Chênh lệch tỷ giá,Foreign exchange differences,foreign_exchange_differences,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Quỹ đầu tư và phát triển,Investment and development funds,investment_and_development_funds,2025-Q2,148775592768.0,MCM,2026-08-23 19:35:01
+Quỹ dự phòng tài chính,Financial reserve funds,financial_reserve_funds,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Quỹ khác,Other funds,other_funds,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Lãi chưa phân phối,Undistributed earnings,undistributed_earnings,2025-Q2,240292924713.0,MCM,2026-08-23 19:35:01
+Quỹ hỗ trợ sắp xếp doanh nghiệp,Enterprise arrangement fund,enterprise_arrangement_fund,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Vốn Ngân sách nhà nước và quỹ khác,Budget sources and other funds,budget_sources_and_other_funds,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+"Quỹ khen thưởng, phúc lợi (trước 2010)",Bonus and welfare funds (Before 2010),bonus_and_welfare_funds_before_2010,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Vốn ngân sách nhà nước và quỹ khác,Budget sources and other funds,budget_sources_and_other_funds,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Lợi ích của cổ đông thiểu số,Minority interests (Before 2015),minority_interests_before_2015,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Tổng cộng nguồn vốn,Total resource,total_resource,2025-Q2,2900412392276.0,MCM,2026-08-23 19:35:01
+Cổ phiếu ưu đãi,Preferred shares,preferred_shares,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Đầu tư nắm giữ đến ngày đáo hạn,Held-to-maturity investment,held_to_maturity_investment,2025-Q2,1580000000000.0,MCM,2026-08-23 19:35:01
+Vốn kinh doanh ở các đơn vị trực thuộc,Paid-in capital in wholly-owned subsidiaries,paid_in_capital_in_wholly_owned_subsidiaries,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Tài sản thiếu cần xử lý,Shortage of current assets waiting for solution,shortage_of_current_assets_waiting_for_solution,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải thu cho vay ngắn hạn,Short-term loans receivables,short_term_loans_receivables,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Giao dịch mua bán lại trái phiếu Chính phủ,Government bonds purchased for resale,government_bonds_purchased_for_resale,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Trả trước người bán dài hạn,Long-term prepayments to suppliers,long_term_prepayments_to_suppliers,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải thu cho vay dài hạn,Long-term loans receivables,long_term_loans_receivables,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Tài sản dở dang dài hạn,Long-term incomplete assets,long_term_incomplete_assets,2025-Q2,325547796639.0,MCM,2026-08-23 19:35:01
+"Chi phí sản xuất, kinh doanh dở dang dài hạn",Long-term cost of work in progress,long_term_cost_of_work_in_progress,2025-Q2,16352207856.0,MCM,2026-08-23 19:35:01
+Đầu tư nắm giữ đến ngày đáo hạn,Held-to-maturity investment,held_to_maturity_investment,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+"Thiết bị, vật tư, phụ tùng thay thế dài hạn","Long-term equipment, material and spare parts",long_term_equipment_material_and_spare_parts,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Doanh thu chưa thực hiện ngắn hạn,Short-term unrealized revenue,short_term_unrealized_revenue,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Quỹ bình ổn giá,Price stabilization fund,price_stabilization_fund,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Giao dịch mua bán lại trái phiếu chính phủ,Government bonds purchased for resale,government_bonds_purchased_for_resale,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Người mua trả tiền trước dài hạn,Long-term advances from customers,long_term_advances_from_customers,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Chi phí phải trả dài hạn,Long-term accrued expenses,long_term_accrued_expenses,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ về vốn kinh doanh,Intra-company payables for operating capital received,intra_company_payables_for_operating_capital_received,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Trái phiếu chuyển đổi,Convertible bonds,convertible_bonds,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu ưu đãi,Preferred shares,preferred_shares,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu phổ thông,Common shares,common_shares,2025-Q2,1100000000000.0,MCM,2026-08-23 19:35:01
+Quyền chọn chuyển đổi trái phiếu,Conversion options on convertible bonds,conversion_options_on_convertible_bonds,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+LNST chưa phân phối lũy kế đến cuối kỳ trước,Beginning accumulated undistributed earnings,beginning_accumulated_undistributed_earnings,2025-Q2,129133690202.0,MCM,2026-08-23 19:35:01
+LNST chưa phân phối kỳ này,Current period undistributed earnings,current_period_undistributed_earnings,2025-Q2,111159234511.0,MCM,2026-08-23 19:35:01
+Xây dựng cơ bản đang dở dang,Construction in progress,construction_in_progress,2025-Q2,309195588783.0,MCM,2026-08-23 19:35:01
+Lợi thế thương mại,Goodwill,goodwill,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Lợi ích cổ đông không kiểm soát,Minority interests,minority_interests,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+Nguồn kinh phí đã hình thành TSCĐ,Funds used for fixed asset acquisitions,funds_used_for_fixed_asset_acquisitions,2025-Q2,0.0,MCM,2026-08-23 19:35:01
+TÀI SẢN NGẮN HẠN,CURRENT ASSETS,current_assets,2025-Q1,2134842206226.0,MCM,2026-08-23 19:35:01
+Tiền và tương đương tiền,Cash and cash equivalents,cash_and_cash_equivalents,2025-Q1,74484069423.0,MCM,2026-08-23 19:35:01
+Tiền,Cash,cash,2025-Q1,24484069423.0,MCM,2026-08-23 19:35:01
+Các khoản tương đương tiền,Cash equivalents,cash_equivalents,2025-Q1,50000000000.0,MCM,2026-08-23 19:35:01
+Đầu tư ngắn hạn,Short-term investments,short_term_investments,2025-Q1,1605000000000.0,MCM,2026-08-23 19:35:01
+Đầu tư ngắn hạn,Short-term investments,short_term_investments,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá,Provision for diminution,provision_for_diminution,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Các khoản phải thu,Accounts receivable,accounts_receivable,2025-Q1,206045735097.0,MCM,2026-08-23 19:35:01
+Phải thu khách hàng,Trade accounts receivable,trade_accounts_receivable,2025-Q1,155855101476.0,MCM,2026-08-23 19:35:01
+Trả trước người bán,Prepayments to suppliers,prepayments_to_suppliers,2025-Q1,18099690550.0,MCM,2026-08-23 19:35:01
+Phải thu nội bộ,Intercompany receivables,intercompany_receivables,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải thu hợp đồng xây dựng đang thực hiện,Construction contract in progress receivables,construction_contract_in_progress_receivables,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải thu khác,Other receivables,other_receivables,2025-Q1,32246043071.0,MCM,2026-08-23 19:35:01
+Dự phòng nợ khó đòi,Provision for doubtful debts,provision_for_doubtful_debts,2025-Q1,-155100000.0,MCM,2026-08-23 19:35:01
+"Hàng tồn kho, ròng","Inventories, Net",inventories_net,2025-Q1,239070102409.0,MCM,2026-08-23 19:35:01
+Hàng tồn kho,Inventories,inventories,2025-Q1,240200696198.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá hàng tồn kho,Provision for decline in inventories,provision_for_decline_in_inventories,2025-Q1,-1130593789.0,MCM,2026-08-23 19:35:01
+Tài sản lưu động khác,Other current assets,other_current_assets,2025-Q1,10242299297.0,MCM,2026-08-23 19:35:01
+Chi phí trả trước ngắn hạn,Short-term prepayments,short_term_prepayments,2025-Q1,7449571701.0,MCM,2026-08-23 19:35:01
+Thuế GTGT được khấu trừ,VAT to be claimed,vat_to_be_claimed,2025-Q1,1217542268.0,MCM,2026-08-23 19:35:01
+Phải thu thuế khác,Other taxes receivable,other_taxes_receivable,2025-Q1,1575185328.0,MCM,2026-08-23 19:35:01
+Tài sản lưu động khác,Other current assets,other_current_assets,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+TÀI SẢN DÀI HẠN,LONG-TERM ASSETS,long_term_assets,2025-Q1,621555715289.0,MCM,2026-08-23 19:35:01
+Phải thu dài hạn,Long-term trade receivables,long_term_trade_receivables,2025-Q1,90000000.0,MCM,2026-08-23 19:35:01
+Phải thu khách hàng dài hạn,Long-term trade receivables from customers,long_term_trade_receivables_from_customers,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải thu nội bộ dài hạn,Long-term intercompany receivables,long_term_intercompany_receivables,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải thu dài hạn khác,Other long-term receivables,other_long_term_receivables,2025-Q1,90000000.0,MCM,2026-08-23 19:35:01
+Dự phòng phải thu dài hạn,Provision for doubtful LT receivable,provision_for_doubtful_lt_receivable,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Tài sản cố định,Fixed assets,fixed_assets,2025-Q1,363816548986.0,MCM,2026-08-23 19:35:01
+GTCL TSCĐ hữu hình,Tangible fixed assets,tangible_fixed_assets,2025-Q1,363816548986.0,MCM,2026-08-23 19:35:01
+Nguyên giá TSCĐ hữu hình,Cost,cost,2025-Q1,1164094590984.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế TSCĐ hữu hình,Accumulated depreciation,accumulated_depreciation,2025-Q1,-800278041998.0,MCM,2026-08-23 19:35:01
+GTCL tài sản thuê tài chính,Finance lease assets,finance_lease_assets,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá tài sản thuê tài chính,Cost,cost,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế tài sản thuê tài chính,Accumulated depreciation,accumulated_depreciation,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+GTCL tài sản cố định vô hình,Intangible fixed assets,intangible_fixed_assets,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá TSCĐ vô hình,Cost,cost,2025-Q1,3988000000.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế TSCĐ vô hình,Accumulated depreciation,accumulated_depreciation,2025-Q1,-3988000000.0,MCM,2026-08-23 19:35:01
+Xây dựng cơ bản đang dang dở (trước 2015),Construction in progress (before 2015),construction_in_progress_before_2015,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Giá trị ròng tài sản đầu tư,Investment properties,investment_properties,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá tài sản đầu tư,Cost,cost,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế tài sản đầu tư,Accumulated depreciation,accumulated_depreciation,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Đầu tư dài hạn,Long-term investments,long_term_investments,2025-Q1,83719600.0,MCM,2026-08-23 19:35:01
+Đầu tư vào các công ty con,Investments in subsidiaries,investments_in_subsidiaries,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Đầu tư vào các công ty liên kết,Investments in associates,investments_in_associates,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Đầu tư dài hạn khác,Other long-term investments,other_long_term_investments,2025-Q1,83719600.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá đầu tư dài hạn,Provision for long-term investments,provision_for_long_term_investments,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Lợi thế thương mại (trước 2015),Goodwill (before 2015),goodwill_before_2015,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Tài sản dài hạn khác,Other long-term assets,other_long_term_assets,2025-Q1,15370409194.0,MCM,2026-08-23 19:35:01
+Trả trước dài hạn,Long-term prepayments,long_term_prepayments,2025-Q1,15370409194.0,MCM,2026-08-23 19:35:01
+Thuế thu nhập hoãn lại,Deferred income tax assets,deferred_income_tax_assets,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Các tài sản dài hạn khác,Other long-term assets,other_long_term_assets,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+TỔNG CỘNG TÀI SẢN,Total Assets,total_assets,2025-Q1,2756397921515.0,MCM,2026-08-23 19:35:01
+NỢ PHẢI TRẢ,Liabilities,liabilities,2025-Q1,408223273392.0,MCM,2026-08-23 19:35:01
+Nợ ngắn hạn,Current liabilities,current_liabilities,2025-Q1,404375151316.0,MCM,2026-08-23 19:35:01
+Vay ngắn hạn,Short-term borrowings,short_term_borrowings,2025-Q1,164000000000.0,MCM,2026-08-23 19:35:01
+Phải trả người bán,Trade accounts payable,trade_accounts_payable,2025-Q1,160347664981.0,MCM,2026-08-23 19:35:01
+Người mua trả tiền trước,Advances from customers,advances_from_customers,2025-Q1,6051172588.0,MCM,2026-08-23 19:35:01
+Thuế và các khoản phải trả Nhà nước,Taxes and other payable to State Budget,taxes_and_other_payable_to_state_budget,2025-Q1,6414701441.0,MCM,2026-08-23 19:35:01
+Phải trả người lao động,Payable to employees,payable_to_employees,2025-Q1,10323725041.0,MCM,2026-08-23 19:35:01
+Chi phí phải trả,Accrued expenses,accrued_expenses,2025-Q1,38657512343.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ,Intercompany payables,intercompany_payables,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải trả về xây dựng cơ bản,Construction contract in progress payables,construction_contract_in_progress_payables,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải trả khác,Other payables,other_payables,2025-Q1,2088501398.0,MCM,2026-08-23 19:35:01
+Dự phòng các khoản phải trả ngắn hạn,Provision for ST liabilities,provision_for_st_liabilities,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+"Quỹ khen thưởng, phúc lợi",Bonus and welfare funds,bonus_and_welfare_funds,2025-Q1,16491873524.0,MCM,2026-08-23 19:35:01
+Nợ dài hạn,Long-term liabilities,long_term_liabilities,2025-Q1,3848122076.0,MCM,2026-08-23 19:35:01
+Phải trả nhà cung cấp dài hạn,Long-term trade payables,long_term_trade_payables,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ dài hạn,Long-term intercompany payables,long_term_intercompany_payables,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải trả dài hạn khác,Other long-term payables,other_long_term_payables,2025-Q1,711627552.0,MCM,2026-08-23 19:35:01
+Vay dài hạn,Long-term borrowings,long_term_borrowings,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Thuế thu nhập hoãn lại,Deferred income tax liabilities,deferred_income_tax_liabilities,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Dự phòng trợ cấp thôi việc,Provision for severance allowances,provision_for_severance_allowances,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Dự phòng các khoản nợ dài hạn,Provision for long-term liabilities,provision_for_long_term_liabilities,2025-Q1,3136494524.0,MCM,2026-08-23 19:35:01
+Doanh thu chưa thực hiện,Deferred revenue,deferred_revenue,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Quỹ phát triển khoa học công nghệ,Technology-science development fund,technology_science_development_fund,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Vốn chủ sở hữu,Owner's Equity,owners_equity,2025-Q1,2348174648123.0,MCM,2026-08-23 19:35:01
+Vốn và các quỹ,Capital and reserves,capital_and_reserves,2025-Q1,2348174648123.0,MCM,2026-08-23 19:35:01
+Vốn góp,Paid-in capital,paid_in_capital,2025-Q1,1100000000000.0,MCM,2026-08-23 19:35:01
+Thặng dư vốn cổ phần,Share premium,share_premium,2025-Q1,817274340000.0,MCM,2026-08-23 19:35:01
+Vốn khác,Owner's other capital,owners_other_capital,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu quỹ,Treasury shares,treasury_shares,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Chênh lệch đánh giá lại tài sản,Differences upon asset revaluation,differences_upon_asset_revaluation,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Chênh lệch tỷ giá,Foreign exchange differences,foreign_exchange_differences,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Quỹ đầu tư và phát triển,Investment and development funds,investment_and_development_funds,2025-Q1,148775592768.0,MCM,2026-08-23 19:35:01
+Quỹ dự phòng tài chính,Financial reserve funds,financial_reserve_funds,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Quỹ khác,Other funds,other_funds,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Lãi chưa phân phối,Undistributed earnings,undistributed_earnings,2025-Q1,282124715355.0,MCM,2026-08-23 19:35:01
+Quỹ hỗ trợ sắp xếp doanh nghiệp,Enterprise arrangement fund,enterprise_arrangement_fund,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Vốn Ngân sách nhà nước và quỹ khác,Budget sources and other funds,budget_sources_and_other_funds,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+"Quỹ khen thưởng, phúc lợi (trước 2010)",Bonus and welfare funds (Before 2010),bonus_and_welfare_funds_before_2010,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Vốn ngân sách nhà nước và quỹ khác,Budget sources and other funds,budget_sources_and_other_funds,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Lợi ích của cổ đông thiểu số,Minority interests (Before 2015),minority_interests_before_2015,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Tổng cộng nguồn vốn,Total resource,total_resource,2025-Q1,2756397921515.0,MCM,2026-08-23 19:35:01
+Cổ phiếu ưu đãi,Preferred shares,preferred_shares,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Đầu tư nắm giữ đến ngày đáo hạn,Held-to-maturity investment,held_to_maturity_investment,2025-Q1,1605000000000.0,MCM,2026-08-23 19:35:01
+Vốn kinh doanh ở các đơn vị trực thuộc,Paid-in capital in wholly-owned subsidiaries,paid_in_capital_in_wholly_owned_subsidiaries,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Tài sản thiếu cần xử lý,Shortage of current assets waiting for solution,shortage_of_current_assets_waiting_for_solution,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải thu cho vay ngắn hạn,Short-term loans receivables,short_term_loans_receivables,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Giao dịch mua bán lại trái phiếu Chính phủ,Government bonds purchased for resale,government_bonds_purchased_for_resale,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Trả trước người bán dài hạn,Long-term prepayments to suppliers,long_term_prepayments_to_suppliers,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải thu cho vay dài hạn,Long-term loans receivables,long_term_loans_receivables,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Tài sản dở dang dài hạn,Long-term incomplete assets,long_term_incomplete_assets,2025-Q1,242195037509.0,MCM,2026-08-23 19:35:01
+"Chi phí sản xuất, kinh doanh dở dang dài hạn",Long-term cost of work in progress,long_term_cost_of_work_in_progress,2025-Q1,19059115341.0,MCM,2026-08-23 19:35:01
+Đầu tư nắm giữ đến ngày đáo hạn,Held-to-maturity investment,held_to_maturity_investment,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+"Thiết bị, vật tư, phụ tùng thay thế dài hạn","Long-term equipment, material and spare parts",long_term_equipment_material_and_spare_parts,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Doanh thu chưa thực hiện ngắn hạn,Short-term unrealized revenue,short_term_unrealized_revenue,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Quỹ bình ổn giá,Price stabilization fund,price_stabilization_fund,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Giao dịch mua bán lại trái phiếu chính phủ,Government bonds purchased for resale,government_bonds_purchased_for_resale,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Người mua trả tiền trước dài hạn,Long-term advances from customers,long_term_advances_from_customers,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Chi phí phải trả dài hạn,Long-term accrued expenses,long_term_accrued_expenses,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ về vốn kinh doanh,Intra-company payables for operating capital received,intra_company_payables_for_operating_capital_received,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Trái phiếu chuyển đổi,Convertible bonds,convertible_bonds,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu ưu đãi,Preferred shares,preferred_shares,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu phổ thông,Common shares,common_shares,2025-Q1,1100000000000.0,MCM,2026-08-23 19:35:01
+Quyền chọn chuyển đổi trái phiếu,Conversion options on convertible bonds,conversion_options_on_convertible_bonds,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+LNST chưa phân phối lũy kế đến cuối kỳ trước,Beginning accumulated undistributed earnings,beginning_accumulated_undistributed_earnings,2025-Q1,239133690202.0,MCM,2026-08-23 19:35:01
+LNST chưa phân phối kỳ này,Current period undistributed earnings,current_period_undistributed_earnings,2025-Q1,42991025153.0,MCM,2026-08-23 19:35:01
+Xây dựng cơ bản đang dở dang,Construction in progress,construction_in_progress,2025-Q1,223135922168.0,MCM,2026-08-23 19:35:01
+Lợi thế thương mại,Goodwill,goodwill,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Lợi ích cổ đông không kiểm soát,Minority interests,minority_interests,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+Nguồn kinh phí đã hình thành TSCĐ,Funds used for fixed asset acquisitions,funds_used_for_fixed_asset_acquisitions,2025-Q1,0.0,MCM,2026-08-23 19:35:01
+TÀI SẢN NGẮN HẠN,CURRENT ASSETS,current_assets,2024-Q4,2114926082075.0,MCM,2026-08-23 19:35:01
+Tiền và tương đương tiền,Cash and cash equivalents,cash_and_cash_equivalents,2024-Q4,36267752726.0,MCM,2026-08-23 19:35:01
+Tiền,Cash,cash,2024-Q4,36267752726.0,MCM,2026-08-23 19:35:01
+Các khoản tương đương tiền,Cash equivalents,cash_equivalents,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Đầu tư ngắn hạn,Short-term investments,short_term_investments,2024-Q4,1603000000000.0,MCM,2026-08-23 19:35:01
+Đầu tư ngắn hạn,Short-term investments,short_term_investments,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá,Provision for diminution,provision_for_diminution,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Các khoản phải thu,Accounts receivable,accounts_receivable,2024-Q4,287023894347.0,MCM,2026-08-23 19:35:01
+Phải thu khách hàng,Trade accounts receivable,trade_accounts_receivable,2024-Q4,206655644830.0,MCM,2026-08-23 19:35:01
+Trả trước người bán,Prepayments to suppliers,prepayments_to_suppliers,2024-Q4,29914356101.0,MCM,2026-08-23 19:35:01
+Phải thu nội bộ,Intercompany receivables,intercompany_receivables,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải thu hợp đồng xây dựng đang thực hiện,Construction contract in progress receivables,construction_contract_in_progress_receivables,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải thu khác,Other receivables,other_receivables,2024-Q4,50608993416.0,MCM,2026-08-23 19:35:01
+Dự phòng nợ khó đòi,Provision for doubtful debts,provision_for_doubtful_debts,2024-Q4,-155100000.0,MCM,2026-08-23 19:35:01
+"Hàng tồn kho, ròng","Inventories, Net",inventories_net,2024-Q4,172386603573.0,MCM,2026-08-23 19:35:01
+Hàng tồn kho,Inventories,inventories,2024-Q4,172957909407.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá hàng tồn kho,Provision for decline in inventories,provision_for_decline_in_inventories,2024-Q4,-571305834.0,MCM,2026-08-23 19:35:01
+Tài sản lưu động khác,Other current assets,other_current_assets,2024-Q4,16247831429.0,MCM,2026-08-23 19:35:01
+Chi phí trả trước ngắn hạn,Short-term prepayments,short_term_prepayments,2024-Q4,8936379971.0,MCM,2026-08-23 19:35:01
+Thuế GTGT được khấu trừ,VAT to be claimed,vat_to_be_claimed,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải thu thuế khác,Other taxes receivable,other_taxes_receivable,2024-Q4,7311451458.0,MCM,2026-08-23 19:35:01
+Tài sản lưu động khác,Other current assets,other_current_assets,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+TÀI SẢN DÀI HẠN,LONG-TERM ASSETS,long_term_assets,2024-Q4,571747101640.0,MCM,2026-08-23 19:35:01
+Phải thu dài hạn,Long-term trade receivables,long_term_trade_receivables,2024-Q4,90000000.0,MCM,2026-08-23 19:35:01
+Phải thu khách hàng dài hạn,Long-term trade receivables from customers,long_term_trade_receivables_from_customers,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải thu nội bộ dài hạn,Long-term intercompany receivables,long_term_intercompany_receivables,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải thu dài hạn khác,Other long-term receivables,other_long_term_receivables,2024-Q4,90000000.0,MCM,2026-08-23 19:35:01
+Dự phòng phải thu dài hạn,Provision for doubtful LT receivable,provision_for_doubtful_lt_receivable,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Tài sản cố định,Fixed assets,fixed_assets,2024-Q4,366583594443.0,MCM,2026-08-23 19:35:01
+GTCL TSCĐ hữu hình,Tangible fixed assets,tangible_fixed_assets,2024-Q4,366583594443.0,MCM,2026-08-23 19:35:01
+Nguyên giá TSCĐ hữu hình,Cost,cost,2024-Q4,1153103657833.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế TSCĐ hữu hình,Accumulated depreciation,accumulated_depreciation,2024-Q4,-786520063390.0,MCM,2026-08-23 19:35:01
+GTCL tài sản thuê tài chính,Finance lease assets,finance_lease_assets,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá tài sản thuê tài chính,Cost,cost,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế tài sản thuê tài chính,Accumulated depreciation,accumulated_depreciation,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+GTCL tài sản cố định vô hình,Intangible fixed assets,intangible_fixed_assets,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá TSCĐ vô hình,Cost,cost,2024-Q4,3988000000.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế TSCĐ vô hình,Accumulated depreciation,accumulated_depreciation,2024-Q4,-3988000000.0,MCM,2026-08-23 19:35:01
+Xây dựng cơ bản đang dang dở (trước 2015),Construction in progress (before 2015),construction_in_progress_before_2015,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Giá trị ròng tài sản đầu tư,Investment properties,investment_properties,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá tài sản đầu tư,Cost,cost,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế tài sản đầu tư,Accumulated depreciation,accumulated_depreciation,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Đầu tư dài hạn,Long-term investments,long_term_investments,2024-Q4,83719600.0,MCM,2026-08-23 19:35:01
+Đầu tư vào các công ty con,Investments in subsidiaries,investments_in_subsidiaries,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Đầu tư vào các công ty liên kết,Investments in associates,investments_in_associates,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Đầu tư dài hạn khác,Other long-term investments,other_long_term_investments,2024-Q4,83719600.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá đầu tư dài hạn,Provision for long-term investments,provision_for_long_term_investments,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Lợi thế thương mại (trước 2015),Goodwill (before 2015),goodwill_before_2015,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Tài sản dài hạn khác,Other long-term assets,other_long_term_assets,2024-Q4,18185469778.0,MCM,2026-08-23 19:35:01
+Trả trước dài hạn,Long-term prepayments,long_term_prepayments,2024-Q4,18185469778.0,MCM,2026-08-23 19:35:01
+Thuế thu nhập hoãn lại,Deferred income tax assets,deferred_income_tax_assets,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Các tài sản dài hạn khác,Other long-term assets,other_long_term_assets,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+TỔNG CỘNG TÀI SẢN,Total Assets,total_assets,2024-Q4,2686673183715.0,MCM,2026-08-23 19:35:01
+NỢ PHẢI TRẢ,Liabilities,liabilities,2024-Q4,381489560745.0,MCM,2026-08-23 19:35:01
+Nợ ngắn hạn,Current liabilities,current_liabilities,2024-Q4,377611942836.0,MCM,2026-08-23 19:35:01
+Vay ngắn hạn,Short-term borrowings,short_term_borrowings,2024-Q4,99000000000.0,MCM,2026-08-23 19:35:01
+Phải trả người bán,Trade accounts payable,trade_accounts_payable,2024-Q4,164836148894.0,MCM,2026-08-23 19:35:01
+Người mua trả tiền trước,Advances from customers,advances_from_customers,2024-Q4,3210506713.0,MCM,2026-08-23 19:35:01
+Thuế và các khoản phải trả Nhà nước,Taxes and other payable to State Budget,taxes_and_other_payable_to_state_budget,2024-Q4,6259234239.0,MCM,2026-08-23 19:35:01
+Phải trả người lao động,Payable to employees,payable_to_employees,2024-Q4,15816061759.0,MCM,2026-08-23 19:35:01
+Chi phí phải trả,Accrued expenses,accrued_expenses,2024-Q4,60266712690.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ,Intercompany payables,intercompany_payables,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải trả về xây dựng cơ bản,Construction contract in progress payables,construction_contract_in_progress_payables,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải trả khác,Other payables,other_payables,2024-Q4,1638920711.0,MCM,2026-08-23 19:35:01
+Dự phòng các khoản phải trả ngắn hạn,Provision for ST liabilities,provision_for_st_liabilities,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+"Quỹ khen thưởng, phúc lợi",Bonus and welfare funds,bonus_and_welfare_funds,2024-Q4,26584357830.0,MCM,2026-08-23 19:35:01
+Nợ dài hạn,Long-term liabilities,long_term_liabilities,2024-Q4,3877617909.0,MCM,2026-08-23 19:35:01
+Phải trả nhà cung cấp dài hạn,Long-term trade payables,long_term_trade_payables,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ dài hạn,Long-term intercompany payables,long_term_intercompany_payables,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải trả dài hạn khác,Other long-term payables,other_long_term_payables,2024-Q4,722927552.0,MCM,2026-08-23 19:35:01
+Vay dài hạn,Long-term borrowings,long_term_borrowings,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Thuế thu nhập hoãn lại,Deferred income tax liabilities,deferred_income_tax_liabilities,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Dự phòng trợ cấp thôi việc,Provision for severance allowances,provision_for_severance_allowances,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Dự phòng các khoản nợ dài hạn,Provision for long-term liabilities,provision_for_long_term_liabilities,2024-Q4,3154690357.0,MCM,2026-08-23 19:35:01
+Doanh thu chưa thực hiện,Deferred revenue,deferred_revenue,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Quỹ phát triển khoa học công nghệ,Technology-science development fund,technology_science_development_fund,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Vốn chủ sở hữu,Owner's Equity,owners_equity,2024-Q4,2305183622970.0,MCM,2026-08-23 19:35:01
+Vốn và các quỹ,Capital and reserves,capital_and_reserves,2024-Q4,2305183622970.0,MCM,2026-08-23 19:35:01
+Vốn góp,Paid-in capital,paid_in_capital,2024-Q4,1100000000000.0,MCM,2026-08-23 19:35:01
+Thặng dư vốn cổ phần,Share premium,share_premium,2024-Q4,817274340000.0,MCM,2026-08-23 19:35:01
+Vốn khác,Owner's other capital,owners_other_capital,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu quỹ,Treasury shares,treasury_shares,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Chênh lệch đánh giá lại tài sản,Differences upon asset revaluation,differences_upon_asset_revaluation,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Chênh lệch tỷ giá,Foreign exchange differences,foreign_exchange_differences,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Quỹ đầu tư và phát triển,Investment and development funds,investment_and_development_funds,2024-Q4,148775592768.0,MCM,2026-08-23 19:35:01
+Quỹ dự phòng tài chính,Financial reserve funds,financial_reserve_funds,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Quỹ khác,Other funds,other_funds,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Lãi chưa phân phối,Undistributed earnings,undistributed_earnings,2024-Q4,239133690202.0,MCM,2026-08-23 19:35:01
+Quỹ hỗ trợ sắp xếp doanh nghiệp,Enterprise arrangement fund,enterprise_arrangement_fund,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Vốn Ngân sách nhà nước và quỹ khác,Budget sources and other funds,budget_sources_and_other_funds,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+"Quỹ khen thưởng, phúc lợi (trước 2010)",Bonus and welfare funds (Before 2010),bonus_and_welfare_funds_before_2010,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Vốn ngân sách nhà nước và quỹ khác,Budget sources and other funds,budget_sources_and_other_funds,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Lợi ích của cổ đông thiểu số,Minority interests (Before 2015),minority_interests_before_2015,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Tổng cộng nguồn vốn,Total resource,total_resource,2024-Q4,2686673183715.0,MCM,2026-08-23 19:35:01
+Cổ phiếu ưu đãi,Preferred shares,preferred_shares,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Đầu tư nắm giữ đến ngày đáo hạn,Held-to-maturity investment,held_to_maturity_investment,2024-Q4,1603000000000.0,MCM,2026-08-23 19:35:01
+Vốn kinh doanh ở các đơn vị trực thuộc,Paid-in capital in wholly-owned subsidiaries,paid_in_capital_in_wholly_owned_subsidiaries,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Tài sản thiếu cần xử lý,Shortage of current assets waiting for solution,shortage_of_current_assets_waiting_for_solution,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải thu cho vay ngắn hạn,Short-term loans receivables,short_term_loans_receivables,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Giao dịch mua bán lại trái phiếu Chính phủ,Government bonds purchased for resale,government_bonds_purchased_for_resale,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Trả trước người bán dài hạn,Long-term prepayments to suppliers,long_term_prepayments_to_suppliers,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải thu cho vay dài hạn,Long-term loans receivables,long_term_loans_receivables,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Tài sản dở dang dài hạn,Long-term incomplete assets,long_term_incomplete_assets,2024-Q4,186804317819.0,MCM,2026-08-23 19:35:01
+"Chi phí sản xuất, kinh doanh dở dang dài hạn",Long-term cost of work in progress,long_term_cost_of_work_in_progress,2024-Q4,20571420405.0,MCM,2026-08-23 19:35:01
+Đầu tư nắm giữ đến ngày đáo hạn,Held-to-maturity investment,held_to_maturity_investment,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+"Thiết bị, vật tư, phụ tùng thay thế dài hạn","Long-term equipment, material and spare parts",long_term_equipment_material_and_spare_parts,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Doanh thu chưa thực hiện ngắn hạn,Short-term unrealized revenue,short_term_unrealized_revenue,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Quỹ bình ổn giá,Price stabilization fund,price_stabilization_fund,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Giao dịch mua bán lại trái phiếu chính phủ,Government bonds purchased for resale,government_bonds_purchased_for_resale,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Người mua trả tiền trước dài hạn,Long-term advances from customers,long_term_advances_from_customers,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Chi phí phải trả dài hạn,Long-term accrued expenses,long_term_accrued_expenses,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ về vốn kinh doanh,Intra-company payables for operating capital received,intra_company_payables_for_operating_capital_received,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Trái phiếu chuyển đổi,Convertible bonds,convertible_bonds,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu ưu đãi,Preferred shares,preferred_shares,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu phổ thông,Common shares,common_shares,2024-Q4,1100000000000.0,MCM,2026-08-23 19:35:01
+Quyền chọn chuyển đổi trái phiếu,Conversion options on convertible bonds,conversion_options_on_convertible_bonds,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+LNST chưa phân phối lũy kế đến cuối kỳ trước,Beginning accumulated undistributed earnings,beginning_accumulated_undistributed_earnings,2024-Q4,151204995150.0,MCM,2026-08-23 19:35:01
+LNST chưa phân phối kỳ này,Current period undistributed earnings,current_period_undistributed_earnings,2024-Q4,87928695052.0,MCM,2026-08-23 19:35:01
+Xây dựng cơ bản đang dở dang,Construction in progress,construction_in_progress,2024-Q4,166232897414.0,MCM,2026-08-23 19:35:01
+Lợi thế thương mại,Goodwill,goodwill,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Lợi ích cổ đông không kiểm soát,Minority interests,minority_interests,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+Nguồn kinh phí đã hình thành TSCĐ,Funds used for fixed asset acquisitions,funds_used_for_fixed_asset_acquisitions,2024-Q4,0.0,MCM,2026-08-23 19:35:01
+TÀI SẢN NGẮN HẠN,CURRENT ASSETS,current_assets,2024-Q3,2176539802225.0,MCM,2026-08-23 19:35:01
+Tiền và tương đương tiền,Cash and cash equivalents,cash_and_cash_equivalents,2024-Q3,51270533280.0,MCM,2026-08-23 19:35:01
+Tiền,Cash,cash,2024-Q3,31270533280.0,MCM,2026-08-23 19:35:01
+Các khoản tương đương tiền,Cash equivalents,cash_equivalents,2024-Q3,20000000000.0,MCM,2026-08-23 19:35:01
+Đầu tư ngắn hạn,Short-term investments,short_term_investments,2024-Q3,1638100000000.0,MCM,2026-08-23 19:35:01
+Đầu tư ngắn hạn,Short-term investments,short_term_investments,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá,Provision for diminution,provision_for_diminution,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Các khoản phải thu,Accounts receivable,accounts_receivable,2024-Q3,284901573289.0,MCM,2026-08-23 19:35:01
+Phải thu khách hàng,Trade accounts receivable,trade_accounts_receivable,2024-Q3,219222200048.0,MCM,2026-08-23 19:35:01
+Trả trước người bán,Prepayments to suppliers,prepayments_to_suppliers,2024-Q3,25193541405.0,MCM,2026-08-23 19:35:01
+Phải thu nội bộ,Intercompany receivables,intercompany_receivables,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải thu hợp đồng xây dựng đang thực hiện,Construction contract in progress receivables,construction_contract_in_progress_receivables,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải thu khác,Other receivables,other_receivables,2024-Q3,40734201836.0,MCM,2026-08-23 19:35:01
+Dự phòng nợ khó đòi,Provision for doubtful debts,provision_for_doubtful_debts,2024-Q3,-248370000.0,MCM,2026-08-23 19:35:01
+"Hàng tồn kho, ròng","Inventories, Net",inventories_net,2024-Q3,194030301097.0,MCM,2026-08-23 19:35:01
+Hàng tồn kho,Inventories,inventories,2024-Q3,194921027952.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá hàng tồn kho,Provision for decline in inventories,provision_for_decline_in_inventories,2024-Q3,-890726855.0,MCM,2026-08-23 19:35:01
+Tài sản lưu động khác,Other current assets,other_current_assets,2024-Q3,8237394559.0,MCM,2026-08-23 19:35:01
+Chi phí trả trước ngắn hạn,Short-term prepayments,short_term_prepayments,2024-Q3,8237394559.0,MCM,2026-08-23 19:35:01
+Thuế GTGT được khấu trừ,VAT to be claimed,vat_to_be_claimed,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải thu thuế khác,Other taxes receivable,other_taxes_receivable,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Tài sản lưu động khác,Other current assets,other_current_assets,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+TÀI SẢN DÀI HẠN,LONG-TERM ASSETS,long_term_assets,2024-Q3,539280095069.0,MCM,2026-08-23 19:35:01
+Phải thu dài hạn,Long-term trade receivables,long_term_trade_receivables,2024-Q3,90000000.0,MCM,2026-08-23 19:35:01
+Phải thu khách hàng dài hạn,Long-term trade receivables from customers,long_term_trade_receivables_from_customers,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải thu nội bộ dài hạn,Long-term intercompany receivables,long_term_intercompany_receivables,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải thu dài hạn khác,Other long-term receivables,other_long_term_receivables,2024-Q3,90000000.0,MCM,2026-08-23 19:35:01
+Dự phòng phải thu dài hạn,Provision for doubtful LT receivable,provision_for_doubtful_lt_receivable,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Tài sản cố định,Fixed assets,fixed_assets,2024-Q3,372711932615.0,MCM,2026-08-23 19:35:01
+GTCL TSCĐ hữu hình,Tangible fixed assets,tangible_fixed_assets,2024-Q3,372711932615.0,MCM,2026-08-23 19:35:01
+Nguyên giá TSCĐ hữu hình,Cost,cost,2024-Q3,1148876489841.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế TSCĐ hữu hình,Accumulated depreciation,accumulated_depreciation,2024-Q3,-776164557226.0,MCM,2026-08-23 19:35:01
+GTCL tài sản thuê tài chính,Finance lease assets,finance_lease_assets,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá tài sản thuê tài chính,Cost,cost,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế tài sản thuê tài chính,Accumulated depreciation,accumulated_depreciation,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+GTCL tài sản cố định vô hình,Intangible fixed assets,intangible_fixed_assets,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá TSCĐ vô hình,Cost,cost,2024-Q3,3988000000.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế TSCĐ vô hình,Accumulated depreciation,accumulated_depreciation,2024-Q3,-3988000000.0,MCM,2026-08-23 19:35:01
+Xây dựng cơ bản đang dang dở (trước 2015),Construction in progress (before 2015),construction_in_progress_before_2015,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Giá trị ròng tài sản đầu tư,Investment properties,investment_properties,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Nguyên giá tài sản đầu tư,Cost,cost,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Khấu hao lũy kế tài sản đầu tư,Accumulated depreciation,accumulated_depreciation,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Đầu tư dài hạn,Long-term investments,long_term_investments,2024-Q3,83719600.0,MCM,2026-08-23 19:35:01
+Đầu tư vào các công ty con,Investments in subsidiaries,investments_in_subsidiaries,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Đầu tư vào các công ty liên kết,Investments in associates,investments_in_associates,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Đầu tư dài hạn khác,Other long-term investments,other_long_term_investments,2024-Q3,83719600.0,MCM,2026-08-23 19:35:01
+Dự phòng giảm giá đầu tư dài hạn,Provision for long-term investments,provision_for_long_term_investments,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Lợi thế thương mại (trước 2015),Goodwill (before 2015),goodwill_before_2015,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Tài sản dài hạn khác,Other long-term assets,other_long_term_assets,2024-Q3,19303985135.0,MCM,2026-08-23 19:35:01
+Trả trước dài hạn,Long-term prepayments,long_term_prepayments,2024-Q3,19303985135.0,MCM,2026-08-23 19:35:01
+Thuế thu nhập hoãn lại,Deferred income tax assets,deferred_income_tax_assets,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Các tài sản dài hạn khác,Other long-term assets,other_long_term_assets,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+TỔNG CỘNG TÀI SẢN,Total Assets,total_assets,2024-Q3,2715819897294.0,MCM,2026-08-23 19:35:01
+NỢ PHẢI TRẢ,Liabilities,liabilities,2024-Q3,364566201726.0,MCM,2026-08-23 19:35:01
+Nợ ngắn hạn,Current liabilities,current_liabilities,2024-Q3,360001487172.0,MCM,2026-08-23 19:35:01
+Vay ngắn hạn,Short-term borrowings,short_term_borrowings,2024-Q3,95000000000.0,MCM,2026-08-23 19:35:01
+Phải trả người bán,Trade accounts payable,trade_accounts_payable,2024-Q3,128743966984.0,MCM,2026-08-23 19:35:01
+Người mua trả tiền trước,Advances from customers,advances_from_customers,2024-Q3,3988369270.0,MCM,2026-08-23 19:35:01
+Thuế và các khoản phải trả Nhà nước,Taxes and other payable to State Budget,taxes_and_other_payable_to_state_budget,2024-Q3,31206354620.0,MCM,2026-08-23 19:35:01
+Phải trả người lao động,Payable to employees,payable_to_employees,2024-Q3,14596780719.0,MCM,2026-08-23 19:35:01
+Chi phí phải trả,Accrued expenses,accrued_expenses,2024-Q3,57783024849.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ,Intercompany payables,intercompany_payables,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải trả về xây dựng cơ bản,Construction contract in progress payables,construction_contract_in_progress_payables,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải trả khác,Other payables,other_payables,2024-Q3,2146397137.0,MCM,2026-08-23 19:35:01
+Dự phòng các khoản phải trả ngắn hạn,Provision for ST liabilities,provision_for_st_liabilities,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+"Quỹ khen thưởng, phúc lợi",Bonus and welfare funds,bonus_and_welfare_funds,2024-Q3,26536593593.0,MCM,2026-08-23 19:35:01
+Nợ dài hạn,Long-term liabilities,long_term_liabilities,2024-Q3,4564714554.0,MCM,2026-08-23 19:35:01
+Phải trả nhà cung cấp dài hạn,Long-term trade payables,long_term_trade_payables,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ dài hạn,Long-term intercompany payables,long_term_intercompany_payables,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải trả dài hạn khác,Other long-term payables,other_long_term_payables,2024-Q3,1371031924.0,MCM,2026-08-23 19:35:01
+Vay dài hạn,Long-term borrowings,long_term_borrowings,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Thuế thu nhập hoãn lại,Deferred income tax liabilities,deferred_income_tax_liabilities,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Dự phòng trợ cấp thôi việc,Provision for severance allowances,provision_for_severance_allowances,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Dự phòng các khoản nợ dài hạn,Provision for long-term liabilities,provision_for_long_term_liabilities,2024-Q3,3193682630.0,MCM,2026-08-23 19:35:01
+Doanh thu chưa thực hiện,Deferred revenue,deferred_revenue,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Quỹ phát triển khoa học công nghệ,Technology-science development fund,technology_science_development_fund,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Vốn chủ sở hữu,Owner's Equity,owners_equity,2024-Q3,2351253695568.0,MCM,2026-08-23 19:35:01
+Vốn và các quỹ,Capital and reserves,capital_and_reserves,2024-Q3,2351253695568.0,MCM,2026-08-23 19:35:01
+Vốn góp,Paid-in capital,paid_in_capital,2024-Q3,1100000000000.0,MCM,2026-08-23 19:35:01
+Thặng dư vốn cổ phần,Share premium,share_premium,2024-Q3,817274340000.0,MCM,2026-08-23 19:35:01
+Vốn khác,Owner's other capital,owners_other_capital,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu quỹ,Treasury shares,treasury_shares,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Chênh lệch đánh giá lại tài sản,Differences upon asset revaluation,differences_upon_asset_revaluation,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Chênh lệch tỷ giá,Foreign exchange differences,foreign_exchange_differences,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Quỹ đầu tư và phát triển,Investment and development funds,investment_and_development_funds,2024-Q3,148775592768.0,MCM,2026-08-23 19:35:01
+Quỹ dự phòng tài chính,Financial reserve funds,financial_reserve_funds,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Quỹ khác,Other funds,other_funds,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Lãi chưa phân phối,Undistributed earnings,undistributed_earnings,2024-Q3,285203762800.0,MCM,2026-08-23 19:35:01
+Quỹ hỗ trợ sắp xếp doanh nghiệp,Enterprise arrangement fund,enterprise_arrangement_fund,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Vốn Ngân sách nhà nước và quỹ khác,Budget sources and other funds,budget_sources_and_other_funds,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+"Quỹ khen thưởng, phúc lợi (trước 2010)",Bonus and welfare funds (Before 2010),bonus_and_welfare_funds_before_2010,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Vốn ngân sách nhà nước và quỹ khác,Budget sources and other funds,budget_sources_and_other_funds,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Lợi ích của cổ đông thiểu số,Minority interests (Before 2015),minority_interests_before_2015,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Tổng cộng nguồn vốn,Total resource,total_resource,2024-Q3,2715819897294.0,MCM,2026-08-23 19:35:01
+Cổ phiếu ưu đãi,Preferred shares,preferred_shares,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Đầu tư nắm giữ đến ngày đáo hạn,Held-to-maturity investment,held_to_maturity_investment,2024-Q3,1638100000000.0,MCM,2026-08-23 19:35:01
+Vốn kinh doanh ở các đơn vị trực thuộc,Paid-in capital in wholly-owned subsidiaries,paid_in_capital_in_wholly_owned_subsidiaries,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Tài sản thiếu cần xử lý,Shortage of current assets waiting for solution,shortage_of_current_assets_waiting_for_solution,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải thu cho vay ngắn hạn,Short-term loans receivables,short_term_loans_receivables,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Giao dịch mua bán lại trái phiếu Chính phủ,Government bonds purchased for resale,government_bonds_purchased_for_resale,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Trả trước người bán dài hạn,Long-term prepayments to suppliers,long_term_prepayments_to_suppliers,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải thu cho vay dài hạn,Long-term loans receivables,long_term_loans_receivables,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Tài sản dở dang dài hạn,Long-term incomplete assets,long_term_incomplete_assets,2024-Q3,147090457719.0,MCM,2026-08-23 19:35:01
+"Chi phí sản xuất, kinh doanh dở dang dài hạn",Long-term cost of work in progress,long_term_cost_of_work_in_progress,2024-Q3,18511034157.0,MCM,2026-08-23 19:35:01
+Đầu tư nắm giữ đến ngày đáo hạn,Held-to-maturity investment,held_to_maturity_investment,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+"Thiết bị, vật tư, phụ tùng thay thế dài hạn","Long-term equipment, material and spare parts",long_term_equipment_material_and_spare_parts,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Doanh thu chưa thực hiện ngắn hạn,Short-term unrealized revenue,short_term_unrealized_revenue,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Quỹ bình ổn giá,Price stabilization fund,price_stabilization_fund,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Giao dịch mua bán lại trái phiếu chính phủ,Government bonds purchased for resale,government_bonds_purchased_for_resale,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Người mua trả tiền trước dài hạn,Long-term advances from customers,long_term_advances_from_customers,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Chi phí phải trả dài hạn,Long-term accrued expenses,long_term_accrued_expenses,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Phải trả nội bộ về vốn kinh doanh,Intra-company payables for operating capital received,intra_company_payables_for_operating_capital_received,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Trái phiếu chuyển đổi,Convertible bonds,convertible_bonds,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu ưu đãi,Preferred shares,preferred_shares,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Cổ phiếu phổ thông,Common shares,common_shares,2024-Q3,1100000000000.0,MCM,2026-08-23 19:35:01
+Quyền chọn chuyển đổi trái phiếu,Conversion options on convertible bonds,conversion_options_on_convertible_bonds,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+LNST chưa phân phối lũy kế đến cuối kỳ trước,Beginning accumulated undistributed earnings,beginning_accumulated_undistributed_earnings,2024-Q3,151204995150.0,MCM,2026-08-23 19:35:01
+LNST chưa phân phối kỳ này,Current period undistributed earnings,current_period_undistributed_earnings,2024-Q3,133998767650.0,MCM,2026-08-23 19:35:01
+Xây dựng cơ bản đang dở dang,Construction in progress,construction_in_progress,2024-Q3,128579423562.0,MCM,2026-08-23 19:35:01
+Lợi thế thương mại,Goodwill,goodwill,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Lợi ích cổ đông không kiểm soát,Minority interests,minority_interests,2024-Q3,0.0,MCM,2026-08-23 19:35:01
+Nguồn kinh phí đã hình thành TSCĐ,Funds used for fixed asset acquisitions,funds_used_for_fixed_asset_acquisitions,2024-Q3,0.0,MCM,2026-08-23 19:35:01
