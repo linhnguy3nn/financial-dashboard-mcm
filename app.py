@@ -24,6 +24,15 @@ st.markdown(
 def load_data():
 
     df_metrics = pd.read_csv("financial_ratios_MCM.csv")
+
+    # File is wide (one column per ratio) — melt into long format so the
+    # rest of the app can filter by "metric" and plot "metric_value".
+    df_metrics = df_metrics.melt(
+        id_vars=["quarter", "Ticker"],
+        var_name="metric",
+        value_name="metric_value"
+    ).rename(columns={"Ticker": "symbol"})
+
     return df_metrics
 
 df_metrics = load_data()
@@ -51,7 +60,7 @@ selected_metric = st.sidebar.selectbox(
 
 # filter data
 df_filtered = df_metrics[
-    df_metrics["symbol"] == symbol# lọc dữ liệu theo symbol được chọn 
+    (df_metrics["symbol"] == symbol) # lọc dữ liệu theo symbol được chọn
     & (df_metrics["metric"] == selected_metric) # lọc dữ liệu theo metric được chọn
 ].sort_values(by="quarter")
 
@@ -92,11 +101,11 @@ if not df_filtered.empty:
             value=symbol
         )
 
-    # update date
+    # latest quarter covered
     with col3:
         st.metric(
-            label="Last Updated",
-            value=latest_row["update_at"]
+            label="Latest Quarter",
+            value=latest_row["quarter"]
         )
 
 
